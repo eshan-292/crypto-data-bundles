@@ -1,0 +1,7369 @@
+{
+ "files": {
+  "download_log.txt": {
+   "bytes": 18268,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/binance_announcements/delisting.json": {
+   "bytes": 75893,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/binance_announcements/new_listing.json": {
+   "bytes": 396854,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/1000BONKUSDT.json": {
+   "bytes": 164667,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/1000LUNCUSDT.json": {
+   "bytes": 123475,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/1000PEPEUSDT.json": {
+   "bytes": 104264,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/1000TAGUSDT.json": {
+   "bytes": 73244,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/2ZUSDT.json": {
+   "bytes": 68567,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AAPLUSDT.json": {
+   "bytes": 14948,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AAVEUSDT.json": {
+   "bytes": 162157,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ACEUSDT.json": {
+   "bytes": 177067,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ADAUSDT.json": {
+   "bytes": 167582,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AEROUSDT.json": {
+   "bytes": 121421,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AKEUSDT.json": {
+   "bytes": 67339,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ALGOUSDT.json": {
+   "bytes": 149680,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AMDSTOCKUSDT.json": {
+   "bytes": 13490,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ANTUSDT.json": {
+   "bytes": 9256,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/APTUSDT.json": {
+   "bytes": 123089,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ARBUSDT.json": {
+   "bytes": 107804,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ARIAUSDT.json": {
+   "bytes": 75073,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ARXUSDT.json": {
+   "bytes": 24022,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ASTERUSDT.json": {
+   "bytes": 68112,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ATOMUSDT.json": {
+   "bytes": 152902,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AVAXUSDT.json": {
+   "bytes": 154342,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/AXISUSDT.json": {
+   "bytes": 6290,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BANANAUSDT.json": {
+   "bytes": 149560,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BANKUSDT.json": {
+   "bytes": 84177,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BARDUSDT.json": {
+   "bytes": 179241,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BCHUSDT.json": {
+   "bytes": 179149,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BEAMUSDT.json": {
+   "bytes": 128403,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BEATUSDT.json": {
+   "bytes": 95602,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BERAUSDT.json": {
+   "bytes": 174171,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BIGTIMEUSDT.json": {
+   "bytes": 139109,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BLESSUSDT.json": {
+   "bytes": 66657,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BLURUSDT.json": {
+   "bytes": 143403,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BMTUSDT.json": {
+   "bytes": 99627,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BNBUSDT.json": {
+   "bytes": 162734,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BREVUSDT.json": {
+   "bytes": 80054,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BTCUSDT.json": {
+   "bytes": 197576,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/BTWUSDT.json": {
+   "bytes": 28871,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CASHCATUSDT.json": {
+   "bytes": 17587,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CCUSDT.json": {
+   "bytes": 61108,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CFGUSDT.json": {
+   "bytes": 39338,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CHIPUSDT.json": {
+   "bytes": 36147,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CLUSDT.json": {
+   "bytes": 30882,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CONLUSDT.json": {
+   "bytes": 4995,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CRCLUSDT.json": {
+   "bytes": 15665,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CRVUSDT.json": {
+   "bytes": 148758,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CVCUSDT.json": {
+   "bytes": 199224,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/CYBERUSDT.json": {
+   "bytes": 149397,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DASHUSDT.json": {
+   "bytes": 144669,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DGAIUSDT.json": {
+   "bytes": 13088,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DOGEUSDT.json": {
+   "bytes": 160363,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DOSUSDT.json": {
+   "bytes": 17046,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DOTUSDT.json": {
+   "bytes": 169302,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DRAMUSDT.json": {
+   "bytes": 14420,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/DRVUSDT.json": {
+   "bytes": 7118,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ELSAUSDT.json": {
+   "bytes": 65230,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ENAUSDT.json": {
+   "bytes": 132209,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ERAUSDT.json": {
+   "bytes": 203024,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ESPUSDT.json": {
+   "bytes": 51323,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ETCUSDT.json": {
+   "bytes": 159894,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ETHFIUSDT.json": {
+   "bytes": 130557,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ETHUSDT.json": {
+   "bytes": 181092,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/EVAAUSDT.json": {
+   "bytes": 63773,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/EWYUSDT.json": {
+   "bytes": 15096,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/FARTCOINUSDT.json": {
+   "bytes": 104681,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/FFUSDT.json": {
+   "bytes": 143129,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/FILUSDT.json": {
+   "bytes": 157513,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/GALAUSDT.json": {
+   "bytes": 146468,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/GOOGLUSDT.json": {
+   "bytes": 16180,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/GRAMUSDT.json": {
+   "bytes": 24551,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/GRASSUSDT.json": {
+   "bytes": 110888,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/GRVTUSDT.json": {
+   "bytes": 18479,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/HAEDALUSDT.json": {
+   "bytes": 89544,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/HBARUSDT.json": {
+   "bytes": 148769,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/HMSTRUSDT.json": {
+   "bytes": 111066,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/HUSDT.json": {
+   "bytes": 211168,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/HYPERUSDT.json": {
+   "bytes": 207749,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/HYPEUSDT.json": {
+   "bytes": 58109,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/IBITUSDT.json": {
+   "bytes": 5595,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ICNTUSDT.json": {
+   "bytes": 77932,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ICPUSDT.json": {
+   "bytes": 150739,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/IDOLUSDT.json": {
+   "bytes": 2377,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/INITUSDT.json": {
+   "bytes": 107071,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/INJUSDT.json": {
+   "bytes": 131725,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/INTCUSDT.json": {
+   "bytes": 16516,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/INXUSDT.json": {
+   "bytes": 46240,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/IRYSUSDT.json": {
+   "bytes": 66763,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/JASMYUSDT.json": {
+   "bytes": 140507,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/JCTUSDT.json": {
+   "bytes": 56758,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/JUPUSDT.json": {
+   "bytes": 134707,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/KAITOUSDT.json": {
+   "bytes": 272455,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/KAVAUSDT.json": {
+   "bytes": 144742,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/KERNELUSDT.json": {
+   "bytes": 93170,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/KORUUSDT.json": {
+   "bytes": 11409,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/LABUSDT.json": {
+   "bytes": 73701,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/LDOUSDT.json": {
+   "bytes": 127039,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/LINKUSDT.json": {
+   "bytes": 178811,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/LITUSDT.json": {
+   "bytes": 50750,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/LSKUSDT.json": {
+   "bytes": 199413,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/LTCUSDT.json": {
+   "bytes": 179947,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MARAUSDT.json": {
+   "bytes": 9636,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MEGAUSDT.json": {
+   "bytes": 60195,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MELANIAUSDT.json": {
+   "bytes": 101494,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/METAUSDT.json": {
+   "bytes": 14915,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/METUSDT.json": {
+   "bytes": 63366,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MEUSDT.json": {
+   "bytes": 178301,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MMTUSDT.json": {
+   "bytes": 119183,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MNTUSDT.json": {
+   "bytes": 93073,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MONUSDT.json": {
+   "bytes": 30383,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MOODENGUSDT.json": {
+   "bytes": 154149,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MOVEUSDT.json": {
+   "bytes": 196619,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MSFTUSDT.json": {
+   "bytes": 15281,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MSTRUSDT.json": {
+   "bytes": 15944,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/MUUSDT.json": {
+   "bytes": 15335,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/NBISUSDT.json": {
+   "bytes": 14415,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/NEARUSDT.json": {
+   "bytes": 149612,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/NESAUSDT.json": {
+   "bytes": 17637,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/NIGHTUSDT.json": {
+   "bytes": 95225,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/NVDAUSDT.json": {
+   "bytes": 15295,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ONDOUSDT.json": {
+   "bytes": 135163,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/OPGUSDT.json": {
+   "bytes": 33308,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/OPUSDT.json": {
+   "bytes": 131643,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ORCAUSDT.json": {
+   "bytes": 218609,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/OUSDT.json": {
+   "bytes": 23894,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PARTIUSDT.json": {
+   "bytes": 94943,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PAXGUSDT.json": {
+   "bytes": 178252,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PENDLEUSDT.json": {
+   "bytes": 98235,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PENGUUSDT.json": {
+   "bytes": 109947,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PEOPLEUSDT.json": {
+   "bytes": 140045,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PIEVERSEUSDT.json": {
+   "bytes": 81802,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PIPPINUSDT.json": {
+   "bytes": 150005,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PNUTUSDT.json": {
+   "bytes": 108801,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/POLUSDT.json": {
+   "bytes": 116033,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PONSUSDT.json": {
+   "bytes": 13743,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PORTALUSDT.json": {
+   "bytes": 127611,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PUFFERUSDT.json": {
+   "bytes": 73071,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PUMPFUNUSDT.json": {
+   "bytes": 77424,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/PYTHUSDT.json": {
+   "bytes": 138500,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/QNTUSDT.json": {
+   "bytes": 99426,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/QQQUSDT.json": {
+   "bytes": 14740,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/RENDERUSDT.json": {
+   "bytes": 117943,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/RESOLVUSDT.json": {
+   "bytes": 136624,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ROBOUSDT.json": {
+   "bytes": 41775,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/RUNEUSDT.json": {
+   "bytes": 144928,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SAHARAUSDT.json": {
+   "bytes": 212005,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SANDUSDT.json": {
+   "bytes": 153618,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SEIUSDT.json": {
+   "bytes": 98751,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SENTUSDT.json": {
+   "bytes": 76833,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SHIB1000USDT.json": {
+   "bytes": 150225,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SKHYNIXUSDT.json": {
+   "bytes": 13914,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SKHYUSDT.json": {
+   "bytes": 9850,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SKYAI1USDT.json": {
+   "bytes": 28778,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SKYUSDT.json": {
+   "bytes": 73758,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SLXUSDT.json": {
+   "bytes": 31329,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SNDKUSDT.json": {
+   "bytes": 16220,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SNXXUSDT.json": {
+   "bytes": 9981,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SOLUSDT.json": {
+   "bytes": 171058,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SOONUSDT.json": {
+   "bytes": 146498,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SOPHUSDT.json": {
+   "bytes": 228268,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SOXLUSDT.json": {
+   "bytes": 14675,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SOXSUSDT.json": {
+   "bytes": 9985,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SPACEUSDT.json": {
+   "bytes": 46244,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SPCXUSDT.json": {
+   "bytes": 13664,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SPYUSDT.json": {
+   "bytes": 13643,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SSVUSDT.json": {
+   "bytes": 106587,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/STRKUSDT.json": {
+   "bytes": 130375,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/STXUSDT.json": {
+   "bytes": 326976,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/SUIUSDT.json": {
+   "bytes": 105314,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TAOUSDT.json": {
+   "bytes": 131398,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/THEUSDT.json": {
+   "bytes": 107302,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TIAUSDT.json": {
+   "bytes": 142236,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TLMUSDT.json": {
+   "bytes": 142218,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TQQQUSDT.json": {
+   "bytes": 11473,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TRUMPUSDT.json": {
+   "bytes": 109176,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TRXUSDT.json": {
+   "bytes": 157801,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TSLAUSDT.json": {
+   "bytes": 15550,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/TUSDT.json": {
+   "bytes": 209095,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/UNITREEUSDT.json": {
+   "bytes": 8827,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/UNIUSDT.json": {
+   "bytes": 165087,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/USD1USDT.json": {
+   "bytes": 78685,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/USELESSUSDT.json": {
+   "bytes": 77229,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/VELVETUSDT.json": {
+   "bytes": 75351,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/VIRTUALUSDT.json": {
+   "bytes": 113581,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/VVVUSDT.json": {
+   "bytes": 102914,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/WCTUSDT.json": {
+   "bytes": 252999,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/WIFUSDT.json": {
+   "bytes": 134625,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/WLDUSDT.json": {
+   "bytes": 99051,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/WLFIUSDT.json": {
+   "bytes": 73199,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XAGUSDT.json": {
+   "bytes": 38585,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XAIUSDT.json": {
+   "bytes": 133552,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XAUTUSDT.json": {
+   "bytes": 94030,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XAUUSDT.json": {
+   "bytes": 38730,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XLFUSDT.json": {
+   "bytes": 9204,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XLMUSDT.json": {
+   "bytes": 153729,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XMRUSDT.json": {
+   "bytes": 141707,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XPINUSDT.json": {
+   "bytes": 67952,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XPLUSDT.json": {
+   "bytes": 71528,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/XRPUSDT.json": {
+   "bytes": 163314,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ZECUSDT.json": {
+   "bytes": 143135,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ZKUSDT.json": {
+   "bytes": 133661,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/bybit_funding/ZROUSDT.json": {
+   "bytes": 123200,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p1.json": {
+   "bytes": 212783,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p2.json": {
+   "bytes": 211899,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p3.json": {
+   "bytes": 212614,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p4.json": {
+   "bytes": 213786,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p5.json": {
+   "bytes": 212971,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p6.json": {
+   "bytes": 213745,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p7.json": {
+   "bytes": 212897,
+   "bundle": "bundle_001.tar"
+  },
+  "extras/coingecko/markets_2026-11-29_p8.json": {
+   "bytes": 213018,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/0GUSDT.parquet": {
+   "bytes": 19808,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000000BOBUSDT.parquet": {
+   "bytes": 22058,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000000MOGUSDT.parquet": {
+   "bytes": 31461,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000BONKUSDT.parquet": {
+   "bytes": 46349,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000BTTCUSDT.parquet": {
+   "bytes": 7412,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000CATUSDT.parquet": {
+   "bytes": 32224,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000CHEEMSUSDT.parquet": {
+   "bytes": 30949,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000FLOKIUSDT.parquet": {
+   "bytes": 53289,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000LUNCUSDT.parquet": {
+   "bytes": 61270,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000PEPEUSDT.parquet": {
+   "bytes": 54482,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000RATSUSDT.parquet": {
+   "bytes": 44239,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000SATSUSDT.parquet": {
+   "bytes": 41869,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000SHIBUSDT.parquet": {
+   "bytes": 80734,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000WHYUSDT.parquet": {
+   "bytes": 21473,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000XECUSDT.parquet": {
+   "bytes": 72796,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1000XUSDT.parquet": {
+   "bytes": 19755,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1INCHUSDT.parquet": {
+   "bytes": 90184,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/1MBABYDOGEUSDT.parquet": {
+   "bytes": 33751,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/2ZUSDT.parquet": {
+   "bytes": 19243,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/42USDT.parquet": {
+   "bytes": 9413,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/4USDT.parquet": {
+   "bytes": 19006,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/A2ZUSDT.parquet": {
+   "bytes": 14249,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AAOIUSDT.parquet": {
+   "bytes": 10029,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AAPLUSDT.parquet": {
+   "bytes": 12019,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AAVEUSDT.parquet": {
+   "bytes": 93368,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ABBVUSDT.parquet": {
+   "bytes": 4739,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ACEUSDT.parquet": {
+   "bytes": 44867,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ACHUSDT.parquet": {
+   "bytes": 55746,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ACNUSDT.parquet": {
+   "bytes": 5833,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ACTUSDT.parquet": {
+   "bytes": 31616,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ACUUSDT.parquet": {
+   "bytes": 15129,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ACXUSDT.parquet": {
+   "bytes": 27579,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ADAUSDT.parquet": {
+   "bytes": 105217,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ADBEUSDT.parquet": {
+   "bytes": 9735,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AERGOUSDT.parquet": {
+   "bytes": 28329,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AEROUSDT.parquet": {
+   "bytes": 30680,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AEVOUSDT.parquet": {
+   "bytes": 40490,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AGIXUSDT.parquet": {
+   "bytes": 26636,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AGLDUSDT.parquet": {
+   "bytes": 49564,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AGPUUSDT.parquet": {
+   "bytes": 6137,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AGTUSDT.parquet": {
+   "bytes": 24511,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AI16ZUSDT.parquet": {
+   "bytes": 17781,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AIAUSDT.parquet": {
+   "bytes": 18684,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AIGENSYNUSDT.parquet": {
+   "bytes": 11426,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AINUSDT.parquet": {
+   "bytes": 22134,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AIOTUSDT.parquet": {
+   "bytes": 25618,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AIOUSDT.parquet": {
+   "bytes": 20910,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AIUSDT.parquet": {
+   "bytes": 37750,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AIXBTUSDT.parquet": {
+   "bytes": 30443,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AKAMUSDT.parquet": {
+   "bytes": 5518,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AKEUSDT.parquet": {
+   "bytes": 19706,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AKROUSDT.parquet": {
+   "bytes": 22420,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AKTUSDT.parquet": {
+   "bytes": 30779,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALABUSDT.parquet": {
+   "bytes": 9448,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALCHUSDT.parquet": {
+   "bytes": 29682,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALGOUSDT.parquet": {
+   "bytes": 94610,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALICEUSDT.parquet": {
+   "bytes": 82475,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALLOUSDT.parquet": {
+   "bytes": 17908,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALLUSDT.parquet": {
+   "bytes": 20775,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALPACAUSDT.parquet": {
+   "bytes": 16371,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALPHAUSDT.parquet": {
+   "bytes": 78933,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALPINEUSDT.parquet": {
+   "bytes": 24698,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ALTUSDT.parquet": {
+   "bytes": 42697,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AMATUSDT.parquet": {
+   "bytes": 10036,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AMBUSDT.parquet": {
+   "bytes": 32907,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AMCUSDT.parquet": {
+   "bytes": 6174,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AMDUSDT.parquet": {
+   "bytes": 11235,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AMGNUSDT.parquet": {
+   "bytes": 4632,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AMZNUSDT.parquet": {
+   "bytes": 14047,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ANCUSDT.parquet": {
+   "bytes": 7220,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ANETUSDT.parquet": {
+   "bytes": 6205,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ANIMEUSDT.parquet": {
+   "bytes": 28338,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ANKRUSDT.parquet": {
+   "bytes": 88053,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ANTHROPICUSDT.parquet": {
+   "bytes": 10121,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ANTUSDT.parquet": {
+   "bytes": 34887,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/APEUSDT.parquet": {
+   "bytes": 69099,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/API3USDT.parquet": {
+   "bytes": 68745,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/APLDUSDT.parquet": {
+   "bytes": 6143,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/APPUSDT.parquet": {
+   "bytes": 8711,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/APRUSDT.parquet": {
+   "bytes": 18462,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/APTUSDT.parquet": {
+   "bytes": 61466,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARBUSDT.parquet": {
+   "bytes": 55141,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARCUSDT.parquet": {
+   "bytes": 29173,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARIAUSDT.parquet": {
+   "bytes": 20208,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARKMUSDT.parquet": {
+   "bytes": 49791,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARKUSDT.parquet": {
+   "bytes": 47608,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARMUSDT.parquet": {
+   "bytes": 10422,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARPAUSDT.parquet": {
+   "bytes": 72415,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARUSDT.parquet": {
+   "bytes": 75342,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ARXUSDT.parquet": {
+   "bytes": 9528,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ASMLUSDT.parquet": {
+   "bytes": 9781,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ASRUSDT.parquet": {
+   "bytes": 23448,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ASTERUSDT.parquet": {
+   "bytes": 19206,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ASTRUSDT.parquet": {
+   "bytes": 56781,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ASTSUSDT.parquet": {
+   "bytes": 10044,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ATAUSDT.parquet": {
+   "bytes": 65457,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ATHUSDT.parquet": {
+   "bytes": 26326,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ATOMUSDT.parquet": {
+   "bytes": 104369,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ATUSDT.parquet": {
+   "bytes": 17660,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AUCTIONUSDT.parquet": {
+   "bytes": 44132,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AUDIOUSDT.parquet": {
+   "bytes": 40844,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AUSDT.parquet": {
+   "bytes": 24040,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AVAAIUSDT.parquet": {
+   "bytes": 29120,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AVAUSDT.parquet": {
+   "bytes": 29823,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AVAXUSDT.parquet": {
+   "bytes": 96742,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AVGOUSDT.parquet": {
+   "bytes": 11617,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AVNTUSDT.parquet": {
+   "bytes": 20060,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AWEUSDT.parquet": {
+   "bytes": 23616,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AXLUSDT.parquet": {
+   "bytes": 40920,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AXSUSDT.parquet": {
+   "bytes": 92303,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AXTIUSDT.parquet": {
+   "bytes": 9891,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/AZTECUSDT.parquet": {
+   "bytes": 13835,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/B2USDT.parquet": {
+   "bytes": 24718,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/B3USDT.parquet": {
+   "bytes": 21409,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BABAUSDT.parquet": {
+   "bytes": 11505,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BABYUSDT.parquet": {
+   "bytes": 25113,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BACUSDT.parquet": {
+   "bytes": 4931,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BADGERUSDT.parquet": {
+   "bytes": 26498,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BAKEUSDT.parquet": {
+   "bytes": 65224,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BALUSDT.parquet": {
+   "bytes": 75748,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BANANAS31USDT.parquet": {
+   "bytes": 26795,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BANANAUSDT.parquet": {
+   "bytes": 34897,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BANDUSDT.parquet": {
+   "bytes": 99184,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BANKUSDT.parquet": {
+   "bytes": 25660,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BANUSDT.parquet": {
+   "bytes": 30231,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BARDUSDT.parquet": {
+   "bytes": 19572,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BASEDUSDT.parquet": {
+   "bytes": 12495,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BASUSDT.parquet": {
+   "bytes": 20684,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BATUSDT.parquet": {
+   "bytes": 97107,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BBUSDT.parquet": {
+   "bytes": 38703,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BBXUSDT.parquet": {
+   "bytes": 10019,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BCHUSDT.parquet": {
+   "bytes": 106129,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BDXNUSDT.parquet": {
+   "bytes": 15323,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BEAMXUSDT.parquet": {
+   "bytes": 46130,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BEATUSDT.parquet": {
+   "bytes": 18072,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BELUSDT.parquet": {
+   "bytes": 91791,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BERAUSDT.parquet": {
+   "bytes": 28615,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BEUSDT.parquet": {
+   "bytes": 10397,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BICOUSDT.parquet": {
+   "bytes": 47292,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BIDUSDT.parquet": {
+   "bytes": 17367,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BIGTIMEUSDT.parquet": {
+   "bytes": 47626,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BILLUSDT.parquet": {
+   "bytes": 11404,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BIOUSDT.parquet": {
+   "bytes": 29768,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BIRBUSDT.parquet": {
+   "bytes": 14890,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BITOUSDT.parquet": {
+   "bytes": 7690,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BLESSUSDT.parquet": {
+   "bytes": 19593,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BLUAIUSDT.parquet": {
+   "bytes": 18513,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BLUEBIRDUSDT.parquet": {
+   "bytes": 22916,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BLURUSDT.parquet": {
+   "bytes": 53929,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BLZUSDT.parquet": {
+   "bytes": 72291,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BMNRUSDT.parquet": {
+   "bytes": 9592,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BMTUSDT.parquet": {
+   "bytes": 26704,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BNBUSDT.parquet": {
+   "bytes": 105722,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BNCUSDT.parquet": {
+   "bytes": 8803,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BNTUSDT.parquet": {
+   "bytes": 48956,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BNXUSDT.parquet": {
+   "bytes": 47093,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BOBUSDT.parquet": {
+   "bytes": 11432,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BOMEUSDT.parquet": {
+   "bytes": 40757,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BONDUSDT.parquet": {
+   "bytes": 23163,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BOTUSDT.parquet": {
+   "bytes": 8504,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BRETTUSDT.parquet": {
+   "bytes": 34894,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BREVUSDT.parquet": {
+   "bytes": 15799,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BRKBUSDT.parquet": {
+   "bytes": 10523,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BROCCOLI714USDT.parquet": {
+   "bytes": 25530,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BROCCOLIF3BUSDT.parquet": {
+   "bytes": 26676,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BRUSDT.parquet": {
+   "bytes": 26652,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BSBUSDT.parquet": {
+   "bytes": 12921,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BSPUSDT.parquet": {
+   "bytes": 8759,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BSVUSDT.parquet": {
+   "bytes": 43471,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BSWUSDT.parquet": {
+   "bytes": 20316,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTCDOMUSDT.parquet": {
+   "bytes": 74814,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTCSTUSDT.parquet": {
+   "bytes": 13586,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTCUSDT.parquet": {
+   "bytes": 106913,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTRUSDT.parquet": {
+   "bytes": 20480,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTSUSDT.parquet": {
+   "bytes": 28527,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTTUSDT.parquet": {
+   "bytes": 15135,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BTWUSDT.parquet": {
+   "bytes": 10442,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BULLAUSDT.parquet": {
+   "bytes": 22556,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BUSDT.parquet": {
+   "bytes": 23788,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BWETUSDT.parquet": {
+   "bytes": 5834,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BXUSDT.parquet": {
+   "bytes": 9886,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BYDUSDT.parquet": {
+   "bytes": 6392,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BZRXUSDT.parquet": {
+   "bytes": 21765,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/BZUSDT.parquet": {
+   "bytes": 12057,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/C98USDT.parquet": {
+   "bytes": 73764,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CAKEUSDT.parquet": {
+   "bytes": 46502,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CAPUSDT.parquet": {
+   "bytes": 9368,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CARVUSDT.parquet": {
+   "bytes": 20948,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CATIUSDT.parquet": {
+   "bytes": 33028,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CATUSDT.parquet": {
+   "bytes": 8946,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CBRSUSDT.parquet": {
+   "bytes": 10678,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CCUSDT.parquet": {
+   "bytes": 18156,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CEGUSDT.parquet": {
+   "bytes": 4943,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CELOUSDT.parquet": {
+   "bytes": 66539,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CELRUSDT.parquet": {
+   "bytes": 77823,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CETUSUSDT.parquet": {
+   "bytes": 31658,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CFGUSDT.parquet": {
+   "bytes": 12843,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CFXUSDT.parquet": {
+   "bytes": 55859,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CGPTUSDT.parquet": {
+   "bytes": 29823,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CHESSUSDT.parquet": {
+   "bytes": 25141,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CHILLGUYUSDT.parquet": {
+   "bytes": 30866,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CHIPUSDT.parquet": {
+   "bytes": 12011,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CHRUSDT.parquet": {
+   "bytes": 83793,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CHZUSDT.parquet": {
+   "bytes": 90420,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CIENUSDT.parquet": {
+   "bytes": 9439,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CKBUSDT.parquet": {
+   "bytes": 55099,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CLANKERUSDT.parquet": {
+   "bytes": 16700,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CLOUSDT.parquet": {
+   "bytes": 18830,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CLUSDT.parquet": {
+   "bytes": 12062,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COAIUSDT.parquet": {
+   "bytes": 19158,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COCOSUSDT.parquet": {
+   "bytes": 9705,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COHRUSDT.parquet": {
+   "bytes": 10396,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COINUSDT.parquet": {
+   "bytes": 14091,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COLLECTUSDT.parquet": {
+   "bytes": 15975,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COMBOUSDT.parquet": {
+   "bytes": 32090,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COMMONUSDT.parquet": {
+   "bytes": 9420,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COMPUSDT.parquet": {
+   "bytes": 94487,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COOKIEUSDT.parquet": {
+   "bytes": 29275,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COPPERUSDT.parquet": {
+   "bytes": 12797,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COSTUSDT.parquet": {
+   "bytes": 9818,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COSUSDT.parquet": {
+   "bytes": 28112,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COTIUSDT.parquet": {
+   "bytes": 88317,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/COWUSDT.parquet": {
+   "bytes": 30979,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRCLUSDT.parquet": {
+   "bytes": 14157,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRDOUSDT.parquet": {
+   "bytes": 9954,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRMLUSDT.parquet": {
+   "bytes": 5818,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRMUSDT.parquet": {
+   "bytes": 10027,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CROSSUSDT.parquet": {
+   "bytes": 22070,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRVUSDT.parquet": {
+   "bytes": 85272,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRWDUSDT.parquet": {
+   "bytes": 9979,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CRWVUSDT.parquet": {
+   "bytes": 10505,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CSCOUSDT.parquet": {
+   "bytes": 10426,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CSOPSAMSUNG2LUSDT.parquet": {
+   "bytes": 7543,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CSOPSKHYNIX2LUSDT.parquet": {
+   "bytes": 7713,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CTKUSDT.parquet": {
+   "bytes": 77928,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CTRUSDT.parquet": {
+   "bytes": 10428,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CTSIUSDT.parquet": {
+   "bytes": 68700,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CTUSDT.parquet": {
+   "bytes": 5714,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CUDISUSDT.parquet": {
+   "bytes": 11956,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CUSDT.parquet": {
+   "bytes": 21998,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CVCUSDT.parquet": {
+   "bytes": 62926,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CVNAUSDT.parquet": {
+   "bytes": 5815,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CVXUSDT.parquet": {
+   "bytes": 45105,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CXMTUSDT.parquet": {
+   "bytes": 7432,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CYBERUSDT.parquet": {
+   "bytes": 49047,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CYPHUSDT.parquet": {
+   "bytes": 6207,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/CYSUSDT.parquet": {
+   "bytes": 16602,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DAMUSDT.parquet": {
+   "bytes": 14734,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DARUSDT.parquet": {
+   "bytes": 41528,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DASHUSDT.parquet": {
+   "bytes": 99522,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DATAIPUSDT.parquet": {
+   "bytes": 8990,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DDOGUSDT.parquet": {
+   "bytes": 6745,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DEEPUSDT.parquet": {
+   "bytes": 25589,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DEFIUSDT.parquet": {
+   "bytes": 75509,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DEGENUSDT.parquet": {
+   "bytes": 25239,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DEGOUSDT.parquet": {
+   "bytes": 23801,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DELLUSDT.parquet": {
+   "bytes": 10210,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DENTUSDT.parquet": {
+   "bytes": 67684,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DEXEUSDT.parquet": {
+   "bytes": 30003,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DFUSDT.parquet": {
+   "bytes": 20536,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DGBUSDT.parquet": {
+   "bytes": 45864,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DIAUSDT.parquet": {
+   "bytes": 32560,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DISUSDT.parquet": {
+   "bytes": 10379,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DJTUSDT.parquet": {
+   "bytes": 7167,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DKNGUSDT.parquet": {
+   "bytes": 9467,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DMCUSDT.parquet": {
+   "bytes": 13647,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DODOUSDT.parquet": {
+   "bytes": 21126,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DODOXUSDT.parquet": {
+   "bytes": 50090,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOGEUSDT.parquet": {
+   "bytes": 99849,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOGSUSDT.parquet": {
+   "bytes": 33589,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOLOUSDT.parquet": {
+   "bytes": 25227,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOODUSDT.parquet": {
+   "bytes": 24777,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOSUSDT.parquet": {
+   "bytes": 7702,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOTECOUSDT.parquet": {
+   "bytes": 5674,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DOTUSDT.parquet": {
+   "bytes": 95451,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DRAMUSDT.parquet": {
+   "bytes": 10487,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DRIFTUSDT.parquet": {
+   "bytes": 31783,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DUSDT.parquet": {
+   "bytes": 24488,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DUSKUSDT.parquet": {
+   "bytes": 71488,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DYDXUSDT.parquet": {
+   "bytes": 72213,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/DYMUSDT.parquet": {
+   "bytes": 42278,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EBAYUSDT.parquet": {
+   "bytes": 9652,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EDENUSDT.parquet": {
+   "bytes": 19118,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EDGEUSDT.parquet": {
+   "bytes": 12976,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EDUUSDT.parquet": {
+   "bytes": 52366,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EGLDUSDT.parquet": {
+   "bytes": 96322,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EIDOUSDT.parquet": {
+   "bytes": 4739,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EIGENUSDT.parquet": {
+   "bytes": 33189,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ELSAUSDT.parquet": {
+   "bytes": 14950,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ENAUSDT.parquet": {
+   "bytes": 39963,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ENJUSDT.parquet": {
+   "bytes": 96598,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ENSOUSDT.parquet": {
+   "bytes": 18616,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ENSUSDT.parquet": {
+   "bytes": 72824,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EOSUSDT.parquet": {
+   "bytes": 71982,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EPICUSDT.parquet": {
+   "bytes": 26966,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EPTUSDT.parquet": {
+   "bytes": 16537,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EQTUSDT.parquet": {
+   "bytes": 4739,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ERAUSDT.parquet": {
+   "bytes": 21739,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ESPORTSUSDT.parquet": {
+   "bytes": 21759,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ESPUSDT.parquet": {
+   "bytes": 14236,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ETCUSDT.parquet": {
+   "bytes": 106866,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ETHFIUSDT.parquet": {
+   "bytes": 40674,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ETHUSDT.parquet": {
+   "bytes": 107426,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ETHWUSDT.parquet": {
+   "bytes": 44700,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EULUSDT.parquet": {
+   "bytes": 18743,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EVAAUSDT.parquet": {
+   "bytes": 19269,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EWJUSDT.parquet": {
+   "bytes": 11984,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EWTUSDT.parquet": {
+   "bytes": 9904,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EWYUSDT.parquet": {
+   "bytes": 12771,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EWZSUSDT.parquet": {
+   "bytes": 4632,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/EWZUSDT.parquet": {
+   "bytes": 9320,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FARTCOINUSDT.parquet": {
+   "bytes": 30153,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FETUSDT.parquet": {
+   "bytes": 56535,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FFUSDT.parquet": {
+   "bytes": 19221,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FHEUSDT.parquet": {
+   "bytes": 25736,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FIDAUSDT.parquet": {
+   "bytes": 33333,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FIGHTUSDT.parquet": {
+   "bytes": 14943,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FILUSDT.parquet": {
+   "bytes": 92940,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FIOUSDT.parquet": {
+   "bytes": 26206,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FISUSDT.parquet": {
+   "bytes": 14586,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLEXUSDT.parquet": {
+   "bytes": 8910,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLMUSDT.parquet": {
+   "bytes": 75627,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLNCUSDT.parquet": {
+   "bytes": 10513,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLOCKUSDT.parquet": {
+   "bytes": 19898,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLOWUSDT.parquet": {
+   "bytes": 63483,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLUIDUSDT.parquet": {
+   "bytes": 19048,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FLUXUSDT.parquet": {
+   "bytes": 33722,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FOGOUSDT.parquet": {
+   "bytes": 15501,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FOLKSUSDT.parquet": {
+   "bytes": 17582,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FOOTBALLUSDT.parquet": {
+   "bytes": 26084,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FORMUSDT.parquet": {
+   "bytes": 26764,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FORTHUSDT.parquet": {
+   "bytes": 18110,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FRAXUSDT.parquet": {
+   "bytes": 15269,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FRONTUSDT.parquet": {
+   "bytes": 17325,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FTMUSDT.parquet": {
+   "bytes": 72471,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FTTUSDT.parquet": {
+   "bytes": 18938,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FUNUSDT.parquet": {
+   "bytes": 19704,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FUSDT.parquet": {
+   "bytes": 22897,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FWDIUSDT.parquet": {
+   "bytes": 8849,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/FXSUSDT.parquet": {
+   "bytes": 47554,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GALAUSDT.parquet": {
+   "bytes": 74650,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GALUSDT.parquet": {
+   "bytes": 34705,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GASUSDT.parquet": {
+   "bytes": 44865,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GDXUSDT.parquet": {
+   "bytes": 7327,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GENIUSUSDT.parquet": {
+   "bytes": 11885,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GEVUSDT.parquet": {
+   "bytes": 8696,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GHSTUSDT.parquet": {
+   "bytes": 23919,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GIGADEVUSDT.parquet": {
+   "bytes": 7810,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GIGGLEUSDT.parquet": {
+   "bytes": 18353,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GLMRUSDT.parquet": {
+   "bytes": 17187,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GLMUSDT.parquet": {
+   "bytes": 41333,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GLWUSDT.parquet": {
+   "bytes": 9818,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GMEUSDT.parquet": {
+   "bytes": 9380,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GMTUSDT.parquet": {
+   "bytes": 69445,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GMXUSDT.parquet": {
+   "bytes": 55928,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GOATUSDT.parquet": {
+   "bytes": 32230,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GOOGLUSDT.parquet": {
+   "bytes": 12329,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GPROUSDT.parquet": {
+   "bytes": 6716,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GPSUSDT.parquet": {
+   "bytes": 27829,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GRAMUSDT.parquet": {
+   "bytes": 8893,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GRASSUSDT.parquet": {
+   "bytes": 31796,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GRIFFAINUSDT.parquet": {
+   "bytes": 29786,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GRTUSDT.parquet": {
+   "bytes": 92963,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GRVTUSDT.parquet": {
+   "bytes": 8080,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GSUSDT.parquet": {
+   "bytes": 7986,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GTCUSDT.parquet": {
+   "bytes": 74593,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GTLBUSDT.parquet": {
+   "bytes": 6621,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GUAUSDT.parquet": {
+   "bytes": 16496,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GUNUSDT.parquet": {
+   "bytes": 26319,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GUSDT.parquet": {
+   "bytes": 34025,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/GWEIUSDT.parquet": {
+   "bytes": 15004,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HAEDALUSDT.parquet": {
+   "bytes": 25257,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HANAUSDT.parquet": {
+   "bytes": 19205,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HANMIUSDT.parquet": {
+   "bytes": 7484,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HBARUSDT.parquet": {
+   "bytes": 87249,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HDUSDT.parquet": {
+   "bytes": 10624,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HEIUSDT.parquet": {
+   "bytes": 27998,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HEMIUSDT.parquet": {
+   "bytes": 20570,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HFTUSDT.parquet": {
+   "bytes": 51206,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HIFIUSDT.parquet": {
+   "bytes": 34460,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HIGHUSDT.parquet": {
+   "bytes": 51379,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HIMSUSDT.parquet": {
+   "bytes": 9586,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HIPPOUSDT.parquet": {
+   "bytes": 24160,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HIVEUSDT.parquet": {
+   "bytes": 29899,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HK0625USDT.parquet": {
+   "bytes": 6674,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HK0700USDT.parquet": {
+   "bytes": 8250,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HK0992USDT.parquet": {
+   "bytes": 6516,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HK1810USDT.parquet": {
+   "bytes": 8011,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HMSTRUSDT.parquet": {
+   "bytes": 32654,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HNTUSDT.parquet": {
+   "bytes": 40823,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HOLOUSDT.parquet": {
+   "bytes": 19575,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HOMEUSDT.parquet": {
+   "bytes": 23476,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HOODUSDT.parquet": {
+   "bytes": 14208,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HOOKUSDT.parquet": {
+   "bytes": 49901,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HOTUSDT.parquet": {
+   "bytes": 77588,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HPEUSDT.parquet": {
+   "bytes": 9717,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HUMAUSDT.parquet": {
+   "bytes": 24480,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HUSDT.parquet": {
+   "bytes": 23013,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HUTUSDT.parquet": {
+   "bytes": 6189,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HYPERUSDT.parquet": {
+   "bytes": 25309,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HYPEUSDT.parquet": {
+   "bytes": 24380,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/HYUNDAIUSDT.parquet": {
+   "bytes": 10099,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IBKRUSDT.parquet": {
+   "bytes": 4935,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IBMUSDT.parquet": {
+   "bytes": 10045,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ICNTUSDT.parquet": {
+   "bytes": 22086,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ICPUSDT.parquet": {
+   "bytes": 75591,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ICXUSDT.parquet": {
+   "bytes": 89870,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IDEXUSDT.parquet": {
+   "bytes": 22374,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IDOLUSDT.parquet": {
+   "bytes": 21858,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IDUSDT.parquet": {
+   "bytes": 55158,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ILVUSDT.parquet": {
+   "bytes": 46227,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IMXUSDT.parquet": {
+   "bytes": 69606,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/INITUSDT.parquet": {
+   "bytes": 25927,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/INJUSDT.parquet": {
+   "bytes": 63504,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/INTCUSDT.parquet": {
+   "bytes": 14341,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/INTWUSDT.parquet": {
+   "bytes": 8661,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/INUSDT.parquet": {
+   "bytes": 21030,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/INXUSDT.parquet": {
+   "bytes": 14874,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IONQUSDT.parquet": {
+   "bytes": 6984,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IOSTUSDT.parquet": {
+   "bytes": 104928,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IOTAUSDT.parquet": {
+   "bytes": 98195,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IOTXUSDT.parquet": {
+   "bytes": 74820,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IOUSDT.parquet": {
+   "bytes": 37070,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IPUSDT.parquet": {
+   "bytes": 23926,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IRENUSDT.parquet": {
+   "bytes": 9895,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IRUSDT.parquet": {
+   "bytes": 10358,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IRYSUSDT.parquet": {
+   "bytes": 17074,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/IWMUSDT.parquet": {
+   "bytes": 9772,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JASMYUSDT.parquet": {
+   "bytes": 67320,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JCTUSDT.parquet": {
+   "bytes": 17637,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JELLYJELLYUSDT.parquet": {
+   "bytes": 26450,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JOEUSDT.parquet": {
+   "bytes": 54712,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JPMUSDT.parquet": {
+   "bytes": 10469,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JSTUSDT.parquet": {
+   "bytes": 25139,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JTOUSDT.parquet": {
+   "bytes": 45535,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/JUPUSDT.parquet": {
+   "bytes": 41674,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KAIAUSDT.parquet": {
+   "bytes": 30009,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KAITOUSDT.parquet": {
+   "bytes": 28081,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KASUSDT.parquet": {
+   "bytes": 45202,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KATUSDT.parquet": {
+   "bytes": 13438,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KAVAUSDT.parquet": {
+   "bytes": 98720,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KDAUSDT.parquet": {
+   "bytes": 21423,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KEEPUSDT.parquet": {
+   "bytes": 13298,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KERNELUSDT.parquet": {
+   "bytes": 25721,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KEYUSDT.parquet": {
+   "bytes": 28471,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KGENUSDT.parquet": {
+   "bytes": 18673,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KITEUSDT.parquet": {
+   "bytes": 18376,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KLACUSDT.parquet": {
+   "bytes": 9415,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KLAYUSDT.parquet": {
+   "bytes": 47206,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KMNOUSDT.parquet": {
+   "bytes": 29709,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KNCUSDT.parquet": {
+   "bytes": 98048,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KODEX200USDT.parquet": {
+   "bytes": 7375,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KOMAUSDT.parquet": {
+   "bytes": 30345,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KORUUSDT.parquet": {
+   "bytes": 9392,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KOUSDT.parquet": {
+   "bytes": 7540,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KSMUSDT.parquet": {
+   "bytes": 94400,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KSTRUSDT.parquet": {
+   "bytes": 8730,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/KUAISHOUUSDT.parquet": {
+   "bytes": 7627,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LABUSDT.parquet": {
+   "bytes": 19064,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LAUSDT.parquet": {
+   "bytes": 23661,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LAYERUSDT.parquet": {
+   "bytes": 28465,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LDOUSDT.parquet": {
+   "bytes": 62196,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LENDUSDT.parquet": {
+   "bytes": 7748,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LEVERUSDT.parquet": {
+   "bytes": 39302,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LGELECTRONICSUSDT.parquet": {
+   "bytes": 7483,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LIGHTUSDT.parquet": {
+   "bytes": 19316,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LINAUSDT.parquet": {
+   "bytes": 58679,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LINEAUSDT.parquet": {
+   "bytes": 20134,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LINKUSDT.parquet": {
+   "bytes": 105556,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LISTAUSDT.parquet": {
+   "bytes": 36559,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LITEUSDT.parquet": {
+   "bytes": 10854,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LITUSDT.parquet": {
+   "bytes": 70922,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LLYUSDT.parquet": {
+   "bytes": 10097,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LOKAUSDT.parquet": {
+   "bytes": 17675,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LOOMUSDT.parquet": {
+   "bytes": 23229,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LPTUSDT.parquet": {
+   "bytes": 73106,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LQTYUSDT.parquet": {
+   "bytes": 55231,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LRCUSDT.parquet": {
+   "bytes": 85706,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LRCXUSDT.parquet": {
+   "bytes": 9426,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LSKUSDT.parquet": {
+   "bytes": 42133,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LTCUSDT.parquet": {
+   "bytes": 101313,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LUMIAUSDT.parquet": {
+   "bytes": 30003,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LUNA2USDT.parquet": {
+   "bytes": 62175,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LUNAUSDT.parquet": {
+   "bytes": 22108,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LYNUSDT.parquet": {
+   "bytes": 18978,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/LYTEUSDT.parquet": {
+   "bytes": 7239,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MAGICUSDT.parquet": {
+   "bytes": 57079,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MAGMAUSDT.parquet": {
+   "bytes": 16152,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MANAUSDT.parquet": {
+   "bytes": 86532,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MANTAUSDT.parquet": {
+   "bytes": 42737,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MANTRAUSDT.parquet": {
+   "bytes": 13307,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MARAUSDT.parquet": {
+   "bytes": 6966,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MARSCOINUSDT.parquet": {
+   "bytes": 6894,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MASKUSDT.parquet": {
+   "bytes": 76076,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MATICUSDT.parquet": {
+   "bytes": 58710,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MAVIAUSDT.parquet": {
+   "bytes": 38397,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MAVUSDT.parquet": {
+   "bytes": 51432,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MBLUSDT.parquet": {
+   "bytes": 11292,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MBOXUSDT.parquet": {
+   "bytes": 29531,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MCDUSDT.parquet": {
+   "bytes": 5514,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MDBUSDT.parquet": {
+   "bytes": 6732,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MDTUSDT.parquet": {
+   "bytes": 20853,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MEGAUSDT.parquet": {
+   "bytes": 14882,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MEITUANUSDT.parquet": {
+   "bytes": 7356,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MELANIAUSDT.parquet": {
+   "bytes": 28477,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MELIUSDT.parquet": {
+   "bytes": 4632,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MEMEFIUSDT.parquet": {
+   "bytes": 10623,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MEMEUSDT.parquet": {
+   "bytes": 46789,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MERLUSDT.parquet": {
+   "bytes": 24234,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/METAUSDT.parquet": {
+   "bytes": 12419,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/METISUSDT.parquet": {
+   "bytes": 39323,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/METUSDT.parquet": {
+   "bytes": 18457,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MEUSDT.parquet": {
+   "bytes": 30487,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MEWUSDT.parquet": {
+   "bytes": 37149,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MILKUSDT.parquet": {
+   "bytes": 13877,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MINAUSDT.parquet": {
+   "bytes": 56479,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MINIMAXUSDT.parquet": {
+   "bytes": 8430,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MIRAUSDT.parquet": {
+   "bytes": 19287,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MITOUSDT.parquet": {
+   "bytes": 20291,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MKRUSDT.parquet": {
+   "bytes": 79481,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MLNUSDT.parquet": {
+   "bytes": 20287,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MMTUSDT.parquet": {
+   "bytes": 17473,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MOCAUSDT.parquet": {
+   "bytes": 29820,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MONUSDT.parquet": {
+   "bytes": 18484,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MOODENGUSDT.parquet": {
+   "bytes": 32387,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MOONSHOTUSDT.parquet": {
+   "bytes": 5974,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MORPHOUSDT.parquet": {
+   "bytes": 31029,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MOVEUSDT.parquet": {
+   "bytes": 30736,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MOVRUSDT.parquet": {
+   "bytes": 43757,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MPUSDT.parquet": {
+   "bytes": 5796,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MRKUSDT.parquet": {
+   "bytes": 6914,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MRNAUSDT.parquet": {
+   "bytes": 7206,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MRVLUSDT.parquet": {
+   "bytes": 10864,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MSFTUSDT.parquet": {
+   "bytes": 11688,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MSTRUSDT.parquet": {
+   "bytes": 14364,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MSTUUSDT.parquet": {
+   "bytes": 5299,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MTLUSDT.parquet": {
+   "bytes": 81944,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MUBARAKUSDT.parquet": {
+   "bytes": 26534,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MUSDT.parquet": {
+   "bytes": 22576,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MUUSDT.parquet": {
+   "bytes": 12229,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MUUUSDT.parquet": {
+   "bytes": 8480,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MVLLUSDT.parquet": {
+   "bytes": 9024,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MYROUSDT.parquet": {
+   "bytes": 29524,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/MYXUSDT.parquet": {
+   "bytes": 23357,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NAORISUSDT.parquet": {
+   "bytes": 21245,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NATGASUSDT.parquet": {
+   "bytes": 11867,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NAVERUSDT.parquet": {
+   "bytes": 7447,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NBISUSDT.parquet": {
+   "bytes": 10403,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NEARUSDT.parquet": {
+   "bytes": 91848,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NEIROETHUSDT.parquet": {
+   "bytes": 20841,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NEIROUSDT.parquet": {
+   "bytes": 33979,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NEOUSDT.parquet": {
+   "bytes": 104725,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NETUSDT.parquet": {
+   "bytes": 7407,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NEWTUSDT.parquet": {
+   "bytes": 22729,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NFLXUSDT.parquet": {
+   "bytes": 9637,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NFPUSDT.parquet": {
+   "bytes": 39747,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NIGHTUSDT.parquet": {
+   "bytes": 16691,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NILUSDT.parquet": {
+   "bytes": 26665,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NKEUSDT.parquet": {
+   "bytes": 5775,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NKNUSDT.parquet": {
+   "bytes": 72739,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NMRUSDT.parquet": {
+   "bytes": 50106,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NOKUSDT.parquet": {
+   "bytes": 9714,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NOMUSDT.parquet": {
+   "bytes": 19153,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NOTUSDT.parquet": {
+   "bytes": 38469,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NOWUSDT.parquet": {
+   "bytes": 10048,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NTRNUSDT.parquet": {
+   "bytes": 37947,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NULSUSDT.parquet": {
+   "bytes": 15477,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NUUSDT.parquet": {
+   "bytes": 9029,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NVDAUSDT.parquet": {
+   "bytes": 12323,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NVDLUSDT.parquet": {
+   "bytes": 6678,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NVOUSDT.parquet": {
+   "bytes": 9750,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/NXPCUSDT.parquet": {
+   "bytes": 24369,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OBOLUSDT.parquet": {
+   "bytes": 13986,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OCEANUSDT.parquet": {
+   "bytes": 64079,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OGNUSDT.parquet": {
+   "bytes": 76871,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OGUSDT.parquet": {
+   "bytes": 24072,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OKLOUSDT.parquet": {
+   "bytes": 5841,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OLUSDT.parquet": {
+   "bytes": 16029,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OMGUSDT.parquet": {
+   "bytes": 76478,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OMNIUSDT.parquet": {
+   "bytes": 25975,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OMUSDT.parquet": {
+   "bytes": 34268,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ONDOUSDT.parquet": {
+   "bytes": 42232,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ONDSUSDT.parquet": {
+   "bytes": 10021,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ONEUSDT.parquet": {
+   "bytes": 83539,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ONGUSDT.parquet": {
+   "bytes": 45566,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ONTUSDT.parquet": {
+   "bytes": 99701,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ONUSDT.parquet": {
+   "bytes": 18341,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OPENAIUSDT.parquet": {
+   "bytes": 10308,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OPENUSDT.parquet": {
+   "bytes": 19425,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OPGUSDT.parquet": {
+   "bytes": 11671,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OPNUSDT.parquet": {
+   "bytes": 13839,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OPUSDT.parquet": {
+   "bytes": 66656,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ORBSUSDT.parquet": {
+   "bytes": 23013,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ORCAUSDT.parquet": {
+   "bytes": 29414,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ORCLUSDT.parquet": {
+   "bytes": 10795,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ORDERUSDT.parquet": {
+   "bytes": 19242,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ORDIUSDT.parquet": {
+   "bytes": 46827,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OURAUSDT.parquet": {
+   "bytes": 5815,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OUSDT.parquet": {
+   "bytes": 9507,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OXTUSDT.parquet": {
+   "bytes": 41453,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/OXYUSDT.parquet": {
+   "bytes": 4632,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PANWUSDT.parquet": {
+   "bytes": 8285,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PARTIUSDT.parquet": {
+   "bytes": 26750,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PATHUSDT.parquet": {
+   "bytes": 6094,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PAXGUSDT.parquet": {
+   "bytes": 25912,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PAYPUSDT.parquet": {
+   "bytes": 11766,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PDDUSDT.parquet": {
+   "bytes": 6896,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PENDLEUSDT.parquet": {
+   "bytes": 50567,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PENGUSDT.parquet": {
+   "bytes": 8185,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PENGUUSDT.parquet": {
+   "bytes": 30606,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PEOPLEUSDT.parquet": {
+   "bytes": 69146,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PERPUSDT.parquet": {
+   "bytes": 42814,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PFEUSDT.parquet": {
+   "bytes": 4632,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PHAROSUSDT.parquet": {
+   "bytes": 11010,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PHAUSDT.parquet": {
+   "bytes": 29642,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PHBUSDT.parquet": {
+   "bytes": 50752,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PIEVERSEUSDT.parquet": {
+   "bytes": 17650,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PIPPINUSDT.parquet": {
+   "bytes": 28107,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PIXELUSDT.parquet": {
+   "bytes": 41827,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PLAYUSDT.parquet": {
+   "bytes": 21388,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PLTRUSDT.parquet": {
+   "bytes": 14126,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PLUMEUSDT.parquet": {
+   "bytes": 26090,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PNUTUSDT.parquet": {
+   "bytes": 31903,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/POLUSDT.parquet": {
+   "bytes": 33933,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/POLYXUSDT.parquet": {
+   "bytes": 46839,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PONKEUSDT.parquet": {
+   "bytes": 20628,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PONSUSDT.parquet": {
+   "bytes": 6681,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/POPCATUSDT.parquet": {
+   "bytes": 34658,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/POPMARTUSDT.parquet": {
+   "bytes": 7842,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PORT3USDT.parquet": {
+   "bytes": 12585,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PORTALUSDT.parquet": {
+   "bytes": 40768,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/POWERUSDT.parquet": {
+   "bytes": 16968,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/POWRUSDT.parquet": {
+   "bytes": 44641,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PREDICTUSDT.parquet": {
+   "bytes": 4771,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PRLUSDT.parquet": {
+   "bytes": 12291,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PROMPTUSDT.parquet": {
+   "bytes": 24940,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PROMUSDT.parquet": {
+   "bytes": 28662,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PROVEUSDT.parquet": {
+   "bytes": 20972,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PTBUSDT.parquet": {
+   "bytes": 20115,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PUFFERUSDT.parquet": {
+   "bytes": 17071,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PUMPBTCUSDT.parquet": {
+   "bytes": 21949,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PUMPUSDT.parquet": {
+   "bytes": 25132,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PUNDIXUSDT.parquet": {
+   "bytes": 24425,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PYPLUSDT.parquet": {
+   "bytes": 7810,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/PYTHUSDT.parquet": {
+   "bytes": 45952,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QCOMUSDT.parquet": {
+   "bytes": 11015,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QNTUSDT.parquet": {
+   "bytes": 57128,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QNTXUSDT.parquet": {
+   "bytes": 10097,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QQQUSDT.parquet": {
+   "bytes": 12012,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QTUMUSDT.parquet": {
+   "bytes": 97337,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QUICKUSDT.parquet": {
+   "bytes": 22082,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/QUSDT.parquet": {
+   "bytes": 20302,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RADUSDT.parquet": {
+   "bytes": 21737,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RAMUSDT.parquet": {
+   "bytes": 7052,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RAREUSDT.parquet": {
+   "bytes": 34267,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RAVEUSDT.parquet": {
+   "bytes": 16622,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RAYSOLUSDT.parquet": {
+   "bytes": 30667,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RAYUSDT.parquet": {
+   "bytes": 27529,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RDDTUSDT.parquet": {
+   "bytes": 7706,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RDNTUSDT.parquet": {
+   "bytes": 46334,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RDWUSDT.parquet": {
+   "bytes": 5242,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RECALLUSDT.parquet": {
+   "bytes": 18388,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/REDUSDT.parquet": {
+   "bytes": 26871,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/REEFUSDT.parquet": {
+   "bytes": 66163,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/REIUSDT.parquet": {
+   "bytes": 21852,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RENDERUSDT.parquet": {
+   "bytes": 34722,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RENUSDT.parquet": {
+   "bytes": 70421,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RESOLVUSDT.parquet": {
+   "bytes": 23339,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/REUSDT.parquet": {
+   "bytes": 9827,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/REZUSDT.parquet": {
+   "bytes": 38749,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RIFUSDT.parquet": {
+   "bytes": 46488,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RIVERUSDT.parquet": {
+   "bytes": 18863,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RIVNUSDT.parquet": {
+   "bytes": 9303,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RKLBUSDT.parquet": {
+   "bytes": 10588,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RLCUSDT.parquet": {
+   "bytes": 98370,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RLSUSDT.parquet": {
+   "bytes": 10347,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RNDRUSDT.parquet": {
+   "bytes": 25133,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ROBOUSDT.parquet": {
+   "bytes": 13448,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RONINUSDT.parquet": {
+   "bytes": 41838,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/ROSEUSDT.parquet": {
+   "bytes": 71210,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RPLUSDT.parquet": {
+   "bytes": 33154,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RSRUSDT.parquet": {
+   "bytes": 93404,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RUMUSDT.parquet": {
+   "bytes": 5852,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RUNEUSDT.parquet": {
+   "bytes": 93936,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RVNUSDT.parquet": {
+   "bytes": 85214,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/RVVUSDT.parquet": {
+   "bytes": 10172,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SAFEUSDT.parquet": {
+   "bytes": 31851,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SAGAUSDT.parquet": {
+   "bytes": 40087,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SAHARAUSDT.parquet": {
+   "bytes": 22614,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SAMSUNGEMUSDT.parquet": {
+   "bytes": 7523,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SAMSUNGUSDT.parquet": {
+   "bytes": 10124,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SANDUSDT.parquet": {
+   "bytes": 90926,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SANTOSUSDT.parquet": {
+   "bytes": 31074,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SAPIENUSDT.parquet": {
+   "bytes": 20738,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SCRTUSDT.parquet": {
+   "bytes": 28533,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SCRUSDT.parquet": {
+   "bytes": 32336,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SCUSDT.parquet": {
+   "bytes": 27679,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SECZUSDT.parquet": {
+   "bytes": 5805,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SEIUSDT.parquet": {
+   "bytes": 49021,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SENTUSDT.parquet": {
+   "bytes": 17275,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SFPUSDT.parquet": {
+   "bytes": 86752,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SHAZUSDT.parquet": {
+   "bytes": 8267,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SHELLUSDT.parquet": {
+   "bytes": 27728,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SHOPUSDT.parquet": {
+   "bytes": 7388,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SIGNUSDT.parquet": {
+   "bytes": 25349,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SIRENUSDT.parquet": {
+   "bytes": 27149,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKATEUSDT.parquet": {
+   "bytes": 12865,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKDDUSDT.parquet": {
+   "bytes": 7239,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKHYNIXUSDT.parquet": {
+   "bytes": 10243,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKHYUSDT.parquet": {
+   "bytes": 8782,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKLUSDT.parquet": {
+   "bytes": 91084,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKRUSDT.parquet": {
+   "bytes": 15139,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKUUUSDT.parquet": {
+   "bytes": 7136,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKYAIUSDT.parquet": {
+   "bytes": 24990,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SKYUSDT.parquet": {
+   "bytes": 19532,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SLERFUSDT.parquet": {
+   "bytes": 18317,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SLPUSDT.parquet": {
+   "bytes": 31349,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SLXUSDT.parquet": {
+   "bytes": 10472,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SMCIUSDT.parquet": {
+   "bytes": 9226,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SMHUSDT.parquet": {
+   "bytes": 7993,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SMRUSDT.parquet": {
+   "bytes": 4632,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SNDKUSDT.parquet": {
+   "bytes": 12239,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SNOWUSDT.parquet": {
+   "bytes": 8649,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SNPSUSDT.parquet": {
+   "bytes": 5290,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SNTUSDT.parquet": {
+   "bytes": 15670,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SNXUSDT.parquet": {
+   "bytes": 93590,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SNXXUSDT.parquet": {
+   "bytes": 8697,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOFIUSDT.parquet": {
+   "bytes": 8026,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOLUSDT.parquet": {
+   "bytes": 97535,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOLVUSDT.parquet": {
+   "bytes": 28580,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOMIUSDT.parquet": {
+   "bytes": 20330,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SONICUSDT.parquet": {
+   "bytes": 29141,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SONYUSDT.parquet": {
+   "bytes": 8925,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOONUSDT.parquet": {
+   "bytes": 23813,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOPHUSDT.parquet": {
+   "bytes": 24551,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOXLUSDT.parquet": {
+   "bytes": 10987,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SOXSUSDT.parquet": {
+   "bytes": 8441,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPACEUSDT.parquet": {
+   "bytes": 15101,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPCXUSDT.parquet": {
+   "bytes": 10623,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPELLUSDT.parquet": {
+   "bytes": 60631,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPKUSDT.parquet": {
+   "bytes": 22642,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPORTFUNUSDT.parquet": {
+   "bytes": 15291,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPXUSDT.parquet": {
+   "bytes": 30476,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SPYUSDT.parquet": {
+   "bytes": 11910,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SQDUSDT.parquet": {
+   "bytes": 23068,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SQQQUSDT.parquet": {
+   "bytes": 8772,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SRMUSDT.parquet": {
+   "bytes": 37043,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/SSVUSDT.parquet": {
+   "bytes": 55524,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/STABLEUSDT.parquet": {
+   "bytes": 17723,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/STARUSDT.parquet": {
+   "bytes": 11025,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/STBLUSDT.parquet": {
+   "bytes": 19511,
+   "bundle": "bundle_001.tar"
+  },
+  "um/klines_1d/STEEMUSDT.parquet": {
+   "bytes": 45836,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STGUSDT.parquet": {
+   "bytes": 59775,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STMUSDT.parquet": {
+   "bytes": 4739,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STMXUSDT.parquet": {
+   "bytes": 59220,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STORJUSDT.parquet": {
+   "bytes": 91303,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STOUSDT.parquet": {
+   "bytes": 25834,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STPTUSDT.parquet": {
+   "bytes": 16188,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STRAXUSDT.parquet": {
+   "bytes": 14844,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STRCUSDT.parquet": {
+   "bytes": 8660,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STRKUSDT.parquet": {
+   "bytes": 41311,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STXUSDT.parquet": {
+   "bytes": 56097,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/STXXUSDT.parquet": {
+   "bytes": 9773,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SUIUSDT.parquet": {
+   "bytes": 53808,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SUNUSDT.parquet": {
+   "bytes": 33917,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SUPERUSDT.parquet": {
+   "bytes": 44721,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SUSDT.parquet": {
+   "bytes": 29321,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SUSHIUSDT.parquet": {
+   "bytes": 95222,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SWARMSUSDT.parquet": {
+   "bytes": 29291,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SWELLUSDT.parquet": {
+   "bytes": 20104,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SXPUSDT.parquet": {
+   "bytes": 83434,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SXTUSDT.parquet": {
+   "bytes": 25337,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SYNUSDT.parquet": {
+   "bytes": 34572,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SYRUPUSDT.parquet": {
+   "bytes": 25171,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/SYSUSDT.parquet": {
+   "bytes": 29005,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TACUSDT.parquet": {
+   "bytes": 21942,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TAGUSDT.parquet": {
+   "bytes": 21474,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TAIKOUSDT.parquet": {
+   "bytes": 22601,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TAKEUSDT.parquet": {
+   "bytes": 20279,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TANSSIUSDT.parquet": {
+   "bytes": 13148,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TAOUSDT.parquet": {
+   "bytes": 38909,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TAUSDT.parquet": {
+   "bytes": 21559,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TBTUSDT.parquet": {
+   "bytes": 7797,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TEAMUSDT.parquet": {
+   "bytes": 6726,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TEMUSDT.parquet": {
+   "bytes": 7014,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TENCENTUSDT.parquet": {
+   "bytes": 8046,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TERUSDT.parquet": {
+   "bytes": 8970,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/THETAUSDT.parquet": {
+   "bytes": 100744,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/THEUSDT.parquet": {
+   "bytes": 30895,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TIAUSDT.parquet": {
+   "bytes": 47508,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TLMUSDT.parquet": {
+   "bytes": 67842,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TMFUSDT.parquet": {
+   "bytes": 7917,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TNSRUSDT.parquet": {
+   "bytes": 39469,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TOKENUSDT.parquet": {
+   "bytes": 34689,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TOMOUSDT.parquet": {
+   "bytes": 48944,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TONUSDT.parquet": {
+   "bytes": 37026,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TOSHIUSDT.parquet": {
+   "bytes": 19341,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TOWNSUSDT.parquet": {
+   "bytes": 21082,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TQQQUSDT.parquet": {
+   "bytes": 8903,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRADOORUSDT.parquet": {
+   "bytes": 19693,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRBUSDT.parquet": {
+   "bytes": 95560,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TREEUSDT.parquet": {
+   "bytes": 21363,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRIAUSDT.parquet": {
+   "bytes": 14750,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TROYUSDT.parquet": {
+   "bytes": 13412,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRUMPUSDT.parquet": {
+   "bytes": 29216,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRUSTUSDT.parquet": {
+   "bytes": 17688,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRUTHUSDT.parquet": {
+   "bytes": 18977,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRUUSDT.parquet": {
+   "bytes": 48797,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TRXUSDT.parquet": {
+   "bytes": 105596,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TSLAUSDT.parquet": {
+   "bytes": 14610,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TSLLUSDT.parquet": {
+   "bytes": 6579,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TSMUSDT.parquet": {
+   "bytes": 11986,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TSTUSDT.parquet": {
+   "bytes": 27775,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TTWOUSDT.parquet": {
+   "bytes": 8909,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TURBOUSDT.parquet": {
+   "bytes": 38248,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TURTLEUSDT.parquet": {
+   "bytes": 17929,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TUSDT.parquet": {
+   "bytes": 54669,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TUTUSDT.parquet": {
+   "bytes": 26174,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TWSTUSDT.parquet": {
+   "bytes": 5868,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TWTUSDT.parquet": {
+   "bytes": 45779,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TXNUSDT.parquet": {
+   "bytes": 8923,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/TZAUSDT.parquet": {
+   "bytes": 8278,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UAIUSDT.parquet": {
+   "bytes": 17655,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UBERUSDT.parquet": {
+   "bytes": 10300,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UBUSDT.parquet": {
+   "bytes": 19973,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UMAUSDT.parquet": {
+   "bytes": 51158,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UNFIUSDT.parquet": {
+   "bytes": 63271,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UNHUSDT.parquet": {
+   "bytes": 5821,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UNITREEUSDT.parquet": {
+   "bytes": 7320,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UNIUSDT.parquet": {
+   "bytes": 94058,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/URNMUSDT.parquet": {
+   "bytes": 9624,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USARUSDT.parquet": {
+   "bytes": 10774,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USDBRLUSDT.parquet": {
+   "bytes": 6117,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USDCUSDT.parquet": {
+   "bytes": 44878,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USDEXUSDT.parquet": {
+   "bytes": 5508,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USELESSUSDT.parquet": {
+   "bytes": 20996,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USTCUSDT.parquet": {
+   "bytes": 44661,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USUALUSDT.parquet": {
+   "bytes": 30250,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/USUSDT.parquet": {
+   "bytes": 16756,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UVXYUSDT.parquet": {
+   "bytes": 9520,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/UXLINKUSDT.parquet": {
+   "bytes": 20438,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VANAUSDT.parquet": {
+   "bytes": 30060,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VANRYUSDT.parquet": {
+   "bytes": 38124,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VELODROMEUSDT.parquet": {
+   "bytes": 29734,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VELVETUSDT.parquet": {
+   "bytes": 22163,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VETUSDT.parquet": {
+   "bytes": 104578,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VFYUSDT.parquet": {
+   "bytes": 11974,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VICUSDT.parquet": {
+   "bytes": 23679,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VIDTUSDT.parquet": {
+   "bytes": 15757,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VINEUSDT.parquet": {
+   "bytes": 22337,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VIRTUALUSDT.parquet": {
+   "bytes": 30439,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VKTXUSDT.parquet": {
+   "bytes": 5491,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VOXELUSDT.parquet": {
+   "bytes": 23478,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VRTUSDT.parquet": {
+   "bytes": 8690,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VSTUSDT.parquet": {
+   "bytes": 7338,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VTHOUSDT.parquet": {
+   "bytes": 28538,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VUSDT.parquet": {
+   "bytes": 10469,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/VVVUSDT.parquet": {
+   "bytes": 28728,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WALUSDT.parquet": {
+   "bytes": 26571,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WAVESUSDT.parquet": {
+   "bytes": 67807,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WAXPUSDT.parquet": {
+   "bytes": 46482,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WCTUSDT.parquet": {
+   "bytes": 25838,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WDCUSDT.parquet": {
+   "bytes": 10537,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WENUSDT.parquet": {
+   "bytes": 8692,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WETUSDT.parquet": {
+   "bytes": 16575,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WIFUSDT.parquet": {
+   "bytes": 42969,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WLDUSDT.parquet": {
+   "bytes": 50992,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WLFIUSDT.parquet": {
+   "bytes": 20296,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WMTUSDT.parquet": {
+   "bytes": 10303,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WOOUSDT.parquet": {
+   "bytes": 68091,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/WUSDT.parquet": {
+   "bytes": 40106,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XAGUSDT.parquet": {
+   "bytes": 15133,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XAIUSDT.parquet": {
+   "bytes": 43568,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XANUSDT.parquet": {
+   "bytes": 19265,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XAUTUSDT.parquet": {
+   "bytes": 12373,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XAUUSDT.parquet": {
+   "bytes": 16398,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XBIUSDT.parquet": {
+   "bytes": 8601,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XCNUSDT.parquet": {
+   "bytes": 14138,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XEMUSDT.parquet": {
+   "bytes": 55639,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XLEUSDT.parquet": {
+   "bytes": 9529,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XLMUSDT.parquet": {
+   "bytes": 106085,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XMRUSDT.parquet": {
+   "bytes": 102708,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XNYUSDT.parquet": {
+   "bytes": 20734,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XOMUSDT.parquet": {
+   "bytes": 5851,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XPDUSDT.parquet": {
+   "bytes": 14525,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XPINUSDT.parquet": {
+   "bytes": 19445,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XPLUSDT.parquet": {
+   "bytes": 20578,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XPTUSDT.parquet": {
+   "bytes": 14672,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XRPUSDT.parquet": {
+   "bytes": 105761,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XTZUSDT.parquet": {
+   "bytes": 95752,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XVGUSDT.parquet": {
+   "bytes": 49888,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/XVSUSDT.parquet": {
+   "bytes": 52643,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/YALAUSDT.parquet": {
+   "bytes": 12849,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/YBUSDT.parquet": {
+   "bytes": 18800,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/YFIIUSDT.parquet": {
+   "bytes": 25628,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/YFIUSDT.parquet": {
+   "bytes": 89962,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/YGGUSDT.parquet": {
+   "bytes": 49595,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZAMAUSDT.parquet": {
+   "bytes": 15557,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZBTUSDT.parquet": {
+   "bytes": 18671,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZCSHUSDT.parquet": {
+   "bytes": 5292,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZECUSDT.parquet": {
+   "bytes": 101841,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZENUSDT.parquet": {
+   "bytes": 91683,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZEREBROUSDT.parquet": {
+   "bytes": 29590,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZESTUSDT.parquet": {
+   "bytes": 10213,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZETAUSDT.parquet": {
+   "bytes": 42164,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZHIPUUSDT.parquet": {
+   "bytes": 8562,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZHONGJIUSDT.parquet": {
+   "bytes": 7547,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZILUSDT.parquet": {
+   "bytes": 94740,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZKCUSDT.parquet": {
+   "bytes": 19647,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZKJUSDT.parquet": {
+   "bytes": 18393,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZKPUSDT.parquet": {
+   "bytes": 16186,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZKUSDT.parquet": {
+   "bytes": 37186,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZMUSDT.parquet": {
+   "bytes": 9588,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZORAUSDT.parquet": {
+   "bytes": 21783,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZRCUSDT.parquet": {
+   "bytes": 12464,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZROUSDT.parquet": {
+   "bytes": 37187,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZRXUSDT.parquet": {
+   "bytes": 95055,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/ZSUSDT.parquet": {
+   "bytes": 6748,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/\u54c8\u57fa\u7c73USDT.parquet": {
+   "bytes": 6635,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/\u5e01\u5b89\u4eba\u751fUSDT.parquet": {
+   "bytes": 18815,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/\u6211\u8e0f\u9a6c\u6765\u4e86USDT.parquet": {
+   "bytes": 15143,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/\u725b\u6765USDT.parquet": {
+   "bytes": 6951,
+   "bundle": "bundle_002.tar"
+  },
+  "um/klines_1d/\u9f99\u867eUSDT.parquet": {
+   "bytes": 13424,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/0GUSDT.parquet": {
+   "bytes": 419333,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000000BOBUSDT.parquet": {
+   "bytes": 469356,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000000MOGUSDT.parquet": {
+   "bytes": 748784,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000BONKUSDT.parquet": {
+   "bytes": 1130471,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000CATUSDT.parquet": {
+   "bytes": 766509,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000CHEEMSUSDT.parquet": {
+   "bytes": 762691,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000FLOKIUSDT.parquet": {
+   "bytes": 1290484,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000LUNCUSDT.parquet": {
+   "bytes": 1631844,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000RATSUSDT.parquet": {
+   "bytes": 1065581,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000SATSUSDT.parquet": {
+   "bytes": 1131231,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000SHIBUSDT.parquet": {
+   "bytes": 1924434,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000WHYUSDT.parquet": {
+   "bytes": 488752,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000XECUSDT.parquet": {
+   "bytes": 1839806,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1000XUSDT.parquet": {
+   "bytes": 354719,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1INCHUSDT.parquet": {
+   "bytes": 1838289,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/1MBABYDOGEUSDT.parquet": {
+   "bytes": 829919,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/2ZUSDT.parquet": {
+   "bytes": 404956,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/4USDT.parquet": {
+   "bytes": 405393,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/A2ZUSDT.parquet": {
+   "bytes": 237298,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AAOIUSDT.parquet": {
+   "bytes": 168545,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AAPLUSDT.parquet": {
+   "bytes": 230198,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AAVEUSDT.parquet": {
+   "bytes": 1876074,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ACEUSDT.parquet": {
+   "bytes": 1117045,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ACHUSDT.parquet": {
+   "bytes": 1468115,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ACTUSDT.parquet": {
+   "bytes": 742325,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ACUUSDT.parquet": {
+   "bytes": 293294,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ACXUSDT.parquet": {
+   "bytes": 609212,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AERGOUSDT.parquet": {
+   "bytes": 636637,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AEROUSDT.parquet": {
+   "bytes": 731124,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AEVOUSDT.parquet": {
+   "bytes": 1007881,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AGIXUSDT.parquet": {
+   "bytes": 478722,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AGLDUSDT.parquet": {
+   "bytes": 1180863,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AGTUSDT.parquet": {
+   "bytes": 549476,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AI16ZUSDT.parquet": {
+   "bytes": 310672,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AIAUSDT.parquet": {
+   "bytes": 385839,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AIGENSYNUSDT.parquet": {
+   "bytes": 207059,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AINUSDT.parquet": {
+   "bytes": 487477,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AIOTUSDT.parquet": {
+   "bytes": 557220,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AIOUSDT.parquet": {
+   "bytes": 454279,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AIUSDT.parquet": {
+   "bytes": 824233,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AIXBTUSDT.parquet": {
+   "bytes": 699275,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AKEUSDT.parquet": {
+   "bytes": 439043,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AKROUSDT.parquet": {
+   "bytes": 117973,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/AKTUSDT.parquet": {
+   "bytes": 723643,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ALCHUSDT.parquet": {
+   "bytes": 678242,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ALGOUSDT.parquet": {
+   "bytes": 1932126,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ALICEUSDT.parquet": {
+   "bytes": 1917293,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ALLOUSDT.parquet": {
+   "bytes": 369169,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ALPACAUSDT.parquet": {
+   "bytes": 245948,
+   "bundle": "bundle_002.tar"
+  },
+  "um/metrics_1h/ALPHAUSDT.parquet": {
+   "bytes": 1385298,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ALPINEUSDT.parquet": {
+   "bytes": 556903,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ALTUSDT.parquet": {
+   "bytes": 1030076,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AMBUSDT.parquet": {
+   "bytes": 693997,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AMDUSDT.parquet": {
+   "bytes": 200061,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AMZNUSDT.parquet": {
+   "bytes": 274979,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ANCUSDT.parquet": {
+   "bytes": 42705,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ANIMEUSDT.parquet": {
+   "bytes": 658558,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ANKRUSDT.parquet": {
+   "bytes": 1844817,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ANTUSDT.parquet": {
+   "bytes": 722623,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/APEUSDT.parquet": {
+   "bytes": 1776038,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/API3USDT.parquet": {
+   "bytes": 1841847,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/APRUSDT.parquet": {
+   "bytes": 388306,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/APTUSDT.parquet": {
+   "bytes": 1672483,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARBUSDT.parquet": {
+   "bytes": 1388437,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARCUSDT.parquet": {
+   "bytes": 661543,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARIAUSDT.parquet": {
+   "bytes": 435606,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARKMUSDT.parquet": {
+   "bytes": 1195774,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARKUSDT.parquet": {
+   "bytes": 1135417,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARMUSDT.parquet": {
+   "bytes": 179026,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARPAUSDT.parquet": {
+   "bytes": 1845504,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ARUSDT.parquet": {
+   "bytes": 1895738,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ASRUSDT.parquet": {
+   "bytes": 554259,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ASTERUSDT.parquet": {
+   "bytes": 422198,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ASTRUSDT.parquet": {
+   "bytes": 1470746,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ATAUSDT.parquet": {
+   "bytes": 1636455,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ATHUSDT.parquet": {
+   "bytes": 588817,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ATOMUSDT.parquet": {
+   "bytes": 1970540,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/ATUSDT.parquet": {
+   "bytes": 380606,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AUCTIONUSDT.parquet": {
+   "bytes": 1077853,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AUDIOUSDT.parquet": {
+   "bytes": 775344,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AUSDT.parquet": {
+   "bytes": 526187,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AVAAIUSDT.parquet": {
+   "bytes": 659536,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AVAUSDT.parquet": {
+   "bytes": 707670,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AVGOUSDT.parquet": {
+   "bytes": 211896,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AVNTUSDT.parquet": {
+   "bytes": 427901,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AWEUSDT.parquet": {
+   "bytes": 535427,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AXLUSDT.parquet": {
+   "bytes": 1015004,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AXSUSDT.parquet": {
+   "bytes": 1807109,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AXTIUSDT.parquet": {
+   "bytes": 167367,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/AZTECUSDT.parquet": {
+   "bytes": 275869,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/B2USDT.parquet": {
+   "bytes": 543132,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/B3USDT.parquet": {
+   "bytes": 438173,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BABYUSDT.parquet": {
+   "bytes": 581932,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BADGERUSDT.parquet": {
+   "bytes": 492288,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BAKEUSDT.parquet": {
+   "bytes": 1398876,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BALUSDT.parquet": {
+   "bytes": 1102163,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BANANAS31USDT.parquet": {
+   "bytes": 619328,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BANANAUSDT.parquet": {
+   "bytes": 815533,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BANDUSDT.parquet": {
+   "bytes": 1911779,
+   "bundle": "bundle_003.tar"
+  },
+  "um/metrics_1h/BANKUSDT.parquet": {
+   "bytes": 570583,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BANUSDT.parquet": {
+   "bytes": 727459,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BARDUSDT.parquet": {
+   "bytes": 419670,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BASEDUSDT.parquet": {
+   "bytes": 231970,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BASUSDT.parquet": {
+   "bytes": 448808,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BATUSDT.parquet": {
+   "bytes": 1925997,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BBUSDT.parquet": {
+   "bytes": 917296,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BCHUSDT.parquet": {
+   "bytes": 1994789,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BDXNUSDT.parquet": {
+   "bytes": 274923,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BEAMXUSDT.parquet": {
+   "bytes": 1108433,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BEATUSDT.parquet": {
+   "bytes": 369877,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BELUSDT.parquet": {
+   "bytes": 1837819,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BERAUSDT.parquet": {
+   "bytes": 656586,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BEUSDT.parquet": {
+   "bytes": 178621,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BICOUSDT.parquet": {
+   "bytes": 1126378,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BIDUSDT.parquet": {
+   "bytes": 293438,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BIGTIMEUSDT.parquet": {
+   "bytes": 1126676,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BILLUSDT.parquet": {
+   "bytes": 197832,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BIOUSDT.parquet": {
+   "bytes": 688730,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BIRBUSDT.parquet": {
+   "bytes": 287764,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BLESSUSDT.parquet": {
+   "bytes": 424735,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BLUAIUSDT.parquet": {
+   "bytes": 394393,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BLURUSDT.parquet": {
+   "bytes": 1291517,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BLZUSDT.parquet": {
+   "bytes": 1006246,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BMTUSDT.parquet": {
+   "bytes": 600127,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BNTUSDT.parquet": {
+   "bytes": 1152099,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BNXUSDT.parquet": {
+   "bytes": 1065869,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BOBUSDT.parquet": {
+   "bytes": 152545,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BOMEUSDT.parquet": {
+   "bytes": 1024170,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BONDUSDT.parquet": {
+   "bytes": 419890,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BRETTUSDT.parquet": {
+   "bytes": 815608,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BREVUSDT.parquet": {
+   "bytes": 315047,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BROCCOLI714USDT.parquet": {
+   "bytes": 599018,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BROCCOLIF3BUSDT.parquet": {
+   "bytes": 599105,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BRUSDT.parquet": {
+   "bytes": 595202,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BSBUSDT.parquet": {
+   "bytes": 237259,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BSVUSDT.parquet": {
+   "bytes": 1081831,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BSWUSDT.parquet": {
+   "bytes": 366992,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BTRUSDT.parquet": {
+   "bytes": 444382,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BTSUSDT.parquet": {
+   "bytes": 181615,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BTTUSDT.parquet": {
+   "bytes": 38996,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BTWUSDT.parquet": {
+   "bytes": 170419,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BULLAUSDT.parquet": {
+   "bytes": 499642,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BUSDT.parquet": {
+   "bytes": 534497,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BZRXUSDT.parquet": {
+   "bytes": 22332,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/BZUSDT.parquet": {
+   "bytes": 243134,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/C98USDT.parquet": {
+   "bytes": 1840984,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CAKEUSDT.parquet": {
+   "bytes": 1093683,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CAPUSDT.parquet": {
+   "bytes": 145227,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CATIUSDT.parquet": {
+   "bytes": 786956,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CBRSUSDT.parquet": {
+   "bytes": 188013,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CCUSDT.parquet": {
+   "bytes": 378424,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CELOUSDT.parquet": {
+   "bytes": 1928427,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CELRUSDT.parquet": {
+   "bytes": 1849573,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CETUSUSDT.parquet": {
+   "bytes": 739676,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CFGUSDT.parquet": {
+   "bytes": 243675,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CFXUSDT.parquet": {
+   "bytes": 1488950,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CGPTUSDT.parquet": {
+   "bytes": 692821,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CHESSUSDT.parquet": {
+   "bytes": 509285,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CHILLGUYUSDT.parquet": {
+   "bytes": 720714,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CHIPUSDT.parquet": {
+   "bytes": 216152,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CHRUSDT.parquet": {
+   "bytes": 1837484,
+   "bundle": "bundle_004.tar"
+  },
+  "um/metrics_1h/CHZUSDT.parquet": {
+   "bytes": 1867130,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CKBUSDT.parquet": {
+   "bytes": 1501706,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CLOUSDT.parquet": {
+   "bytes": 396913,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CLUSDT.parquet": {
+   "bytes": 245690,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COAIUSDT.parquet": {
+   "bytes": 409737,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COCOSUSDT.parquet": {
+   "bytes": 92659,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COINUSDT.parquet": {
+   "bytes": 278628,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COLLECTUSDT.parquet": {
+   "bytes": 317396,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COMBOUSDT.parquet": {
+   "bytes": 650659,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COMPUSDT.parquet": {
+   "bytes": 1993365,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COOKIEUSDT.parquet": {
+   "bytes": 677329,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COSUSDT.parquet": {
+   "bytes": 611665,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COTIUSDT.parquet": {
+   "bytes": 1847331,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/COWUSDT.parquet": {
+   "bytes": 734584,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CRCLUSDT.parquet": {
+   "bytes": 288832,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CROSSUSDT.parquet": {
+   "bytes": 485430,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CRVUSDT.parquet": {
+   "bytes": 1938357,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CRWVUSDT.parquet": {
+   "bytes": 189116,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CTKUSDT.parquet": {
+   "bytes": 1386272,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CTSIUSDT.parquet": {
+   "bytes": 1840454,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CUDISUSDT.parquet": {
+   "bytes": 156024,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CUSDT.parquet": {
+   "bytes": 484057,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CVCUSDT.parquet": {
+   "bytes": 815648,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CVXUSDT.parquet": {
+   "bytes": 1040447,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CYBERUSDT.parquet": {
+   "bytes": 1181203,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/CYSUSDT.parquet": {
+   "bytes": 338840,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DAMUSDT.parquet": {
+   "bytes": 243893,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DARUSDT.parquet": {
+   "bytes": 935921,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DASHUSDT.parquet": {
+   "bytes": 1992911,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DEEPUSDT.parquet": {
+   "bytes": 561286,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DEGENUSDT.parquet": {
+   "bytes": 521712,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DEGOUSDT.parquet": {
+   "bytes": 488612,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DELLUSDT.parquet": {
+   "bytes": 170747,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DENTUSDT.parquet": {
+   "bytes": 1675901,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DEXEUSDT.parquet": {
+   "bytes": 719956,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DFUSDT.parquet": {
+   "bytes": 392584,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DGBUSDT.parquet": {
+   "bytes": 738547,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DIAUSDT.parquet": {
+   "bytes": 763782,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DMCUSDT.parquet": {
+   "bytes": 205374,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DODOUSDT.parquet": {
+   "bytes": 122265,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DODOXUSDT.parquet": {
+   "bytes": 1184472,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DOGSUSDT.parquet": {
+   "bytes": 855860,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DOLOUSDT.parquet": {
+   "bytes": 558201,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DOODUSDT.parquet": {
+   "bytes": 561922,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DOTUSDT.parquet": {
+   "bytes": 1926166,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DRAMUSDT.parquet": {
+   "bytes": 192335,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DRIFTUSDT.parquet": {
+   "bytes": 733548,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DUSDT.parquet": {
+   "bytes": 504219,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DUSKUSDT.parquet": {
+   "bytes": 1825930,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DYDXUSDT.parquet": {
+   "bytes": 1941370,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/DYMUSDT.parquet": {
+   "bytes": 1035651,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/EDENUSDT.parquet": {
+   "bytes": 411102,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/EDGEUSDT.parquet": {
+   "bytes": 239812,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/EDUUSDT.parquet": {
+   "bytes": 1282448,
+   "bundle": "bundle_005.tar"
+  },
+  "um/metrics_1h/EGLDUSDT.parquet": {
+   "bytes": 1866462,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EIGENUSDT.parquet": {
+   "bytes": 801057,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ENJUSDT.parquet": {
+   "bytes": 1844345,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ENSOUSDT.parquet": {
+   "bytes": 405340,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ENSUSDT.parquet": {
+   "bytes": 1886562,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EOSUSDT.parquet": {
+   "bytes": 1192077,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EPICUSDT.parquet": {
+   "bytes": 579994,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EPTUSDT.parquet": {
+   "bytes": 280005,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ERAUSDT.parquet": {
+   "bytes": 480274,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ESPORTSUSDT.parquet": {
+   "bytes": 474221,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ESPUSDT.parquet": {
+   "bytes": 276280,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ETCUSDT.parquet": {
+   "bytes": 1970567,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ETHFIUSDT.parquet": {
+   "bytes": 1000194,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/ETHWUSDT.parquet": {
+   "bytes": 1037557,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EULUSDT.parquet": {
+   "bytes": 399379,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EVAAUSDT.parquet": {
+   "bytes": 415408,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/EWYUSDT.parquet": {
+   "bytes": 248061,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FARTCOINUSDT.parquet": {
+   "bytes": 731650,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FETUSDT.parquet": {
+   "bytes": 1522507,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FFUSDT.parquet": {
+   "bytes": 409958,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FHEUSDT.parquet": {
+   "bytes": 577920,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FIDAUSDT.parquet": {
+   "bytes": 788115,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FIGHTUSDT.parquet": {
+   "bytes": 298818,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FILUSDT.parquet": {
+   "bytes": 1930510,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FIOUSDT.parquet": {
+   "bytes": 555381,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FISUSDT.parquet": {
+   "bytes": 219697,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FLMUSDT.parquet": {
+   "bytes": 1450320,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FLOCKUSDT.parquet": {
+   "bytes": 428795,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FLOWUSDT.parquet": {
+   "bytes": 1860825,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FLUXUSDT.parquet": {
+   "bytes": 791128,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FOGOUSDT.parquet": {
+   "bytes": 310508,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FOLKSUSDT.parquet": {
+   "bytes": 375896,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FORMUSDT.parquet": {
+   "bytes": 618777,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FRAXUSDT.parquet": {
+   "bytes": 297114,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FRONTUSDT.parquet": {
+   "bytes": 319805,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FTMUSDT.parquet": {
+   "bytes": 1018731,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FTTUSDT.parquet": {
+   "bytes": 162436,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FUNUSDT.parquet": {
+   "bytes": 383565,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FUSDT.parquet": {
+   "bytes": 516248,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/FXSUSDT.parquet": {
+   "bytes": 1065839,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GALAUSDT.parquet": {
+   "bytes": 1897325,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GALUSDT.parquet": {
+   "bytes": 722478,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GASUSDT.parquet": {
+   "bytes": 1108908,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GENIUSUSDT.parquet": {
+   "bytes": 213896,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GIGGLEUSDT.parquet": {
+   "bytes": 404558,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GLMRUSDT.parquet": {
+   "bytes": 220860,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GLMUSDT.parquet": {
+   "bytes": 978611,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GLWUSDT.parquet": {
+   "bytes": 159976,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GMTUSDT.parquet": {
+   "bytes": 1794355,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GMXUSDT.parquet": {
+   "bytes": 1545600,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GOATUSDT.parquet": {
+   "bytes": 752401,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GOOGLUSDT.parquet": {
+   "bytes": 241681,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GPSUSDT.parquet": {
+   "bytes": 639507,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GRASSUSDT.parquet": {
+   "bytes": 755257,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GRIFFAINUSDT.parquet": {
+   "bytes": 685026,
+   "bundle": "bundle_006.tar"
+  },
+  "um/metrics_1h/GRTUSDT.parquet": {
+   "bytes": 1855150,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/GTCUSDT.parquet": {
+   "bytes": 1919423,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/GUAUSDT.parquet": {
+   "bytes": 325841,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/GUNUSDT.parquet": {
+   "bytes": 595857,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/GUSDT.parquet": {
+   "bytes": 830856,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/GWEIUSDT.parquet": {
+   "bytes": 289256,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HAEDALUSDT.parquet": {
+   "bytes": 556999,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HANAUSDT.parquet": {
+   "bytes": 413239,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HBARUSDT.parquet": {
+   "bytes": 1847780,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HEIUSDT.parquet": {
+   "bytes": 654525,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HEMIUSDT.parquet": {
+   "bytes": 450710,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HFTUSDT.parquet": {
+   "bytes": 1185149,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HIFIUSDT.parquet": {
+   "bytes": 735912,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HIGHUSDT.parquet": {
+   "bytes": 1218538,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HIPPOUSDT.parquet": {
+   "bytes": 519069,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HIVEUSDT.parquet": {
+   "bytes": 684544,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HMSTRUSDT.parquet": {
+   "bytes": 827747,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HNTUSDT.parquet": {
+   "bytes": 350684,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HOLOUSDT.parquet": {
+   "bytes": 426488,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HOMEUSDT.parquet": {
+   "bytes": 524780,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HOODUSDT.parquet": {
+   "bytes": 284621,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HOOKUSDT.parquet": {
+   "bytes": 1163002,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HOTUSDT.parquet": {
+   "bytes": 1919942,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HUMAUSDT.parquet": {
+   "bytes": 538643,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HUSDT.parquet": {
+   "bytes": 506131,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/HYPERUSDT.parquet": {
+   "bytes": 561827,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/ICNTUSDT.parquet": {
+   "bytes": 492562,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/ICPUSDT.parquet": {
+   "bytes": 1594124,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/ICXUSDT.parquet": {
+   "bytes": 1736992,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IDEXUSDT.parquet": {
+   "bytes": 365020,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IDOLUSDT.parquet": {
+   "bytes": 495501,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IDUSDT.parquet": {
+   "bytes": 1320931,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/ILVUSDT.parquet": {
+   "bytes": 1075385,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IMXUSDT.parquet": {
+   "bytes": 1782318,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/INITUSDT.parquet": {
+   "bytes": 569833,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/INJUSDT.parquet": {
+   "bytes": 1717534,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/INTCUSDT.parquet": {
+   "bytes": 294960,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/INUSDT.parquet": {
+   "bytes": 460376,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/INXUSDT.parquet": {
+   "bytes": 287655,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IOSTUSDT.parquet": {
+   "bytes": 1866346,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IOTAUSDT.parquet": {
+   "bytes": 1928715,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IOTXUSDT.parquet": {
+   "bytes": 1846490,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IOUSDT.parquet": {
+   "bytes": 908375,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IPUSDT.parquet": {
+   "bytes": 494781,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/IRYSUSDT.parquet": {
+   "bytes": 355097,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/JASMYUSDT.parquet": {
+   "bytes": 1786929,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/JCTUSDT.parquet": {
+   "bytes": 386524,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/JELLYJELLYUSDT.parquet": {
+   "bytes": 593357,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/JOEUSDT.parquet": {
+   "bytes": 1304291,
+   "bundle": "bundle_007.tar"
+  },
+  "um/metrics_1h/JSTUSDT.parquet": {
+   "bytes": 556312,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/JTOUSDT.parquet": {
+   "bytes": 1062255,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/JUPUSDT.parquet": {
+   "bytes": 1015630,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KAIAUSDT.parquet": {
+   "bytes": 712568,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KAITOUSDT.parquet": {
+   "bytes": 644308,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KASUSDT.parquet": {
+   "bytes": 1089411,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KATUSDT.parquet": {
+   "bytes": 262896,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KAVAUSDT.parquet": {
+   "bytes": 1931601,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KDAUSDT.parquet": {
+   "bytes": 397494,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KEEPUSDT.parquet": {
+   "bytes": 56274,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KERNELUSDT.parquet": {
+   "bytes": 574440,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KEYUSDT.parquet": {
+   "bytes": 557792,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KGENUSDT.parquet": {
+   "bytes": 400026,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KITEUSDT.parquet": {
+   "bytes": 382627,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KLAYUSDT.parquet": {
+   "bytes": 982077,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KMNOUSDT.parquet": {
+   "bytes": 693807,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KNCUSDT.parquet": {
+   "bytes": 1829236,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KOMAUSDT.parquet": {
+   "bytes": 709957,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KORUUSDT.parquet": {
+   "bytes": 161644,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/KSMUSDT.parquet": {
+   "bytes": 1849620,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LABUSDT.parquet": {
+   "bytes": 394716,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LAUSDT.parquet": {
+   "bytes": 544257,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LAYERUSDT.parquet": {
+   "bytes": 659072,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LDOUSDT.parquet": {
+   "bytes": 1622455,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LEVERUSDT.parquet": {
+   "bytes": 918229,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LIGHTUSDT.parquet": {
+   "bytes": 411403,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LINAUSDT.parquet": {
+   "bytes": 1124423,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LINEAUSDT.parquet": {
+   "bytes": 451853,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LISTAUSDT.parquet": {
+   "bytes": 874119,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LITEUSDT.parquet": {
+   "bytes": 189840,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LITUSDT.parquet": {
+   "bytes": 1562321,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LOOMUSDT.parquet": {
+   "bytes": 414370,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LPTUSDT.parquet": {
+   "bytes": 1889777,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LQTYUSDT.parquet": {
+   "bytes": 1357369,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LRCUSDT.parquet": {
+   "bytes": 1576852,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LSKUSDT.parquet": {
+   "bytes": 1004758,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LTCUSDT.parquet": {
+   "bytes": 1994709,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LUMIAUSDT.parquet": {
+   "bytes": 720111,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LUNA2USDT.parquet": {
+   "bytes": 1628299,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LUNAUSDT.parquet": {
+   "bytes": 102188,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/LYNUSDT.parquet": {
+   "bytes": 406647,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MAGICUSDT.parquet": {
+   "bytes": 1579899,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MAGMAUSDT.parquet": {
+   "bytes": 313483,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MANAUSDT.parquet": {
+   "bytes": 1841108,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MANTAUSDT.parquet": {
+   "bytes": 1058734,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MANTRAUSDT.parquet": {
+   "bytes": 259827,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MARSCOINUSDT.parquet": {
+   "bytes": 84579,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MASKUSDT.parquet": {
+   "bytes": 1828632,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MATICUSDT.parquet": {
+   "bytes": 894686,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MAVIAUSDT.parquet": {
+   "bytes": 897532,
+   "bundle": "bundle_008.tar"
+  },
+  "um/metrics_1h/MAVUSDT.parquet": {
+   "bytes": 1223409,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MBOXUSDT.parquet": {
+   "bytes": 630304,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MDTUSDT.parquet": {
+   "bytes": 343660,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MEGAUSDT.parquet": {
+   "bytes": 287654,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MELANIAUSDT.parquet": {
+   "bytes": 700408,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MEMEFIUSDT.parquet": {
+   "bytes": 110011,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MEMEUSDT.parquet": {
+   "bytes": 1147811,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MERLUSDT.parquet": {
+   "bytes": 529070,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/METAUSDT.parquet": {
+   "bytes": 235857,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/METISUSDT.parquet": {
+   "bytes": 975102,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/METUSDT.parquet": {
+   "bytes": 397710,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MEUSDT.parquet": {
+   "bytes": 725506,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MEWUSDT.parquet": {
+   "bytes": 909515,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MINAUSDT.parquet": {
+   "bytes": 1491178,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MIRAUSDT.parquet": {
+   "bytes": 412274,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MITOUSDT.parquet": {
+   "bytes": 409346,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MKRUSDT.parquet": {
+   "bytes": 1478960,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MLNUSDT.parquet": {
+   "bytes": 408404,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MMTUSDT.parquet": {
+   "bytes": 375371,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MOCAUSDT.parquet": {
+   "bytes": 690340,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MONUSDT.parquet": {
+   "bytes": 410389,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MOODENGUSDT.parquet": {
+   "bytes": 754563,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MORPHOUSDT.parquet": {
+   "bytes": 722671,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MOVEUSDT.parquet": {
+   "bytes": 710087,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MOVRUSDT.parquet": {
+   "bytes": 1063558,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MRVLUSDT.parquet": {
+   "bytes": 192413,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MSFTUSDT.parquet": {
+   "bytes": 214320,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MSTRUSDT.parquet": {
+   "bytes": 284291,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MTLUSDT.parquet": {
+   "bytes": 1818830,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MUBARAKUSDT.parquet": {
+   "bytes": 604363,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MUSDT.parquet": {
+   "bytes": 484685,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MUUSDT.parquet": {
+   "bytes": 229727,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MUUUSDT.parquet": {
+   "bytes": 132423,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MVLLUSDT.parquet": {
+   "bytes": 147128,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MYROUSDT.parquet": {
+   "bytes": 598910,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/MYXUSDT.parquet": {
+   "bytes": 510801,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NAORISUSDT.parquet": {
+   "bytes": 470685,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NATGASUSDT.parquet": {
+   "bytes": 232237,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NBISUSDT.parquet": {
+   "bytes": 182560,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NEARUSDT.parquet": {
+   "bytes": 1842915,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NEIROETHUSDT.parquet": {
+   "bytes": 386785,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NEIROUSDT.parquet": {
+   "bytes": 839737,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NEOUSDT.parquet": {
+   "bytes": 1962121,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NEWTUSDT.parquet": {
+   "bytes": 504447,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NFPUSDT.parquet": {
+   "bytes": 929930,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NIGHTUSDT.parquet": {
+   "bytes": 343972,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NILUSDT.parquet": {
+   "bytes": 620828,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NKNUSDT.parquet": {
+   "bytes": 1532411,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NMRUSDT.parquet": {
+   "bytes": 1218102,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NOMUSDT.parquet": {
+   "bytes": 423149,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NOTUSDT.parquet": {
+   "bytes": 952769,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NTRNUSDT.parquet": {
+   "bytes": 844733,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NUUSDT.parquet": {
+   "bytes": 72493,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NVDAUSDT.parquet": {
+   "bytes": 243033,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/NXPCUSDT.parquet": {
+   "bytes": 536097,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OBOLUSDT.parquet": {
+   "bytes": 204188,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OCEANUSDT.parquet": {
+   "bytes": 821337,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OGNUSDT.parquet": {
+   "bytes": 1835675,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OGUSDT.parquet": {
+   "bytes": 549147,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OMGUSDT.parquet": {
+   "bytes": 1050447,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OMNIUSDT.parquet": {
+   "bytes": 523218,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/OMUSDT.parquet": {
+   "bytes": 765252,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/ONDOUSDT.parquet": {
+   "bytes": 1082709,
+   "bundle": "bundle_009.tar"
+  },
+  "um/metrics_1h/ONEUSDT.parquet": {
+   "bytes": 1868006,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ONGUSDT.parquet": {
+   "bytes": 1068217,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ONTUSDT.parquet": {
+   "bytes": 1930244,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ONUSDT.parquet": {
+   "bytes": 384959,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/OPENUSDT.parquet": {
+   "bytes": 428530,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/OPGUSDT.parquet": {
+   "bytes": 210573,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/OPNUSDT.parquet": {
+   "bytes": 267838,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/OPUSDT.parquet": {
+   "bytes": 1809137,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ORBSUSDT.parquet": {
+   "bytes": 406781,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ORCAUSDT.parquet": {
+   "bytes": 716892,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ORCLUSDT.parquet": {
+   "bytes": 190397,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ORDERUSDT.parquet": {
+   "bytes": 410560,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/ORDIUSDT.parquet": {
+   "bytes": 1104382,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/OXTUSDT.parquet": {
+   "bytes": 957075,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PARTIUSDT.parquet": {
+   "bytes": 593854,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PAXGUSDT.parquet": {
+   "bytes": 617860,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PENDLEUSDT.parquet": {
+   "bytes": 1186458,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PENGUUSDT.parquet": {
+   "bytes": 733523,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PEOPLEUSDT.parquet": {
+   "bytes": 1840078,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PERPUSDT.parquet": {
+   "bytes": 986119,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PHAUSDT.parquet": {
+   "bytes": 686512,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PHBUSDT.parquet": {
+   "bytes": 1155092,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PIEVERSEUSDT.parquet": {
+   "bytes": 360452,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PIPPINUSDT.parquet": {
+   "bytes": 656231,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PIXELUSDT.parquet": {
+   "bytes": 1000916,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PLAYUSDT.parquet": {
+   "bytes": 470803,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PLTRUSDT.parquet": {
+   "bytes": 277690,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PLUMEUSDT.parquet": {
+   "bytes": 599006,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PNUTUSDT.parquet": {
+   "bytes": 738259,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/POLUSDT.parquet": {
+   "bytes": 797469,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/POLYXUSDT.parquet": {
+   "bytes": 1105372,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PONKEUSDT.parquet": {
+   "bytes": 374145,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PONSUSDT.parquet": {
+   "bytes": 78628,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/POPCATUSDT.parquet": {
+   "bytes": 813697,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PORT3USDT.parquet": {
+   "bytes": 166323,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PORTALUSDT.parquet": {
+   "bytes": 1026247,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/POWERUSDT.parquet": {
+   "bytes": 345220,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/POWRUSDT.parquet": {
+   "bytes": 1097951,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PRLUSDT.parquet": {
+   "bytes": 228461,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PROMPTUSDT.parquet": {
+   "bytes": 523133,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PROMUSDT.parquet": {
+   "bytes": 659141,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PROVEUSDT.parquet": {
+   "bytes": 475305,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PTBUSDT.parquet": {
+   "bytes": 418489,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PUMPBTCUSDT.parquet": {
+   "bytes": 463727,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PUMPUSDT.parquet": {
+   "bytes": 574576,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PUNDIXUSDT.parquet": {
+   "bytes": 550300,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/PYTHUSDT.parquet": {
+   "bytes": 1087748,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/QNTUSDT.parquet": {
+   "bytes": 1569404,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/QQQUSDT.parquet": {
+   "bytes": 228563,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/QTUMUSDT.parquet": {
+   "bytes": 1899210,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/QUSDT.parquet": {
+   "bytes": 438131,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RADUSDT.parquet": {
+   "bytes": 350840,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RAREUSDT.parquet": {
+   "bytes": 824811,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RAVEUSDT.parquet": {
+   "bytes": 337301,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RAYSOLUSDT.parquet": {
+   "bytes": 708167,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RAYUSDT.parquet": {
+   "bytes": 251019,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RDNTUSDT.parquet": {
+   "bytes": 1067475,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RECALLUSDT.parquet": {
+   "bytes": 393732,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/REDUSDT.parquet": {
+   "bytes": 602541,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/REEFUSDT.parquet": {
+   "bytes": 1072611,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/REIUSDT.parquet": {
+   "bytes": 426380,
+   "bundle": "bundle_010.tar"
+  },
+  "um/metrics_1h/RENDERUSDT.parquet": {
+   "bytes": 854763,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RENUSDT.parquet": {
+   "bytes": 983284,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RESOLVUSDT.parquet": {
+   "bytes": 521575,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/REUSDT.parquet": {
+   "bytes": 153500,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/REZUSDT.parquet": {
+   "bytes": 939272,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RIFUSDT.parquet": {
+   "bytes": 1106550,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RIVERUSDT.parquet": {
+   "bytes": 397176,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RKLBUSDT.parquet": {
+   "bytes": 187622,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RLCUSDT.parquet": {
+   "bytes": 1908929,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RNDRUSDT.parquet": {
+   "bytes": 526312,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/ROBOUSDT.parquet": {
+   "bytes": 264243,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RONINUSDT.parquet": {
+   "bytes": 1021212,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/ROSEUSDT.parquet": {
+   "bytes": 1812482,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RPLUSDT.parquet": {
+   "bytes": 786444,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RSRUSDT.parquet": {
+   "bytes": 1907549,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RUNEUSDT.parquet": {
+   "bytes": 1837679,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RVNUSDT.parquet": {
+   "bytes": 1852384,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/RVVUSDT.parquet": {
+   "bytes": 116081,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SAFEUSDT.parquet": {
+   "bytes": 739461,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SAGAUSDT.parquet": {
+   "bytes": 984420,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SAHARAUSDT.parquet": {
+   "bytes": 507165,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SAMSUNGUSDT.parquet": {
+   "bytes": 176234,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SANDUSDT.parquet": {
+   "bytes": 1845186,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SANTOSUSDT.parquet": {
+   "bytes": 748297,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SAPIENUSDT.parquet": {
+   "bytes": 449333,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SCRTUSDT.parquet": {
+   "bytes": 616348,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SCRUSDT.parquet": {
+   "bytes": 751546,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SCUSDT.parquet": {
+   "bytes": 140527,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SEIUSDT.parquet": {
+   "bytes": 1186653,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SENTUSDT.parquet": {
+   "bytes": 369174,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SFPUSDT.parquet": {
+   "bytes": 1823780,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SHELLUSDT.parquet": {
+   "bytes": 628240,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SIGNUSDT.parquet": {
+   "bytes": 564431,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SIRENUSDT.parquet": {
+   "bytes": 596514,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKATEUSDT.parquet": {
+   "bytes": 178238,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKHYNIXUSDT.parquet": {
+   "bytes": 176816,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKHYUSDT.parquet": {
+   "bytes": 140495,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKLUSDT.parquet": {
+   "bytes": 1847815,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKRUSDT.parquet": {
+   "bytes": 296852,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKYAIUSDT.parquet": {
+   "bytes": 545051,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SKYUSDT.parquet": {
+   "bytes": 429887,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SLERFUSDT.parquet": {
+   "bytes": 314585,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SLPUSDT.parquet": {
+   "bytes": 701970,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SLXUSDT.parquet": {
+   "bytes": 173154,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SNXUSDT.parquet": {
+   "bytes": 1927453,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SNXXUSDT.parquet": {
+   "bytes": 144347,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SOLVUSDT.parquet": {
+   "bytes": 671216,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SOMIUSDT.parquet": {
+   "bytes": 442494,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SONICUSDT.parquet": {
+   "bytes": 690467,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SOONUSDT.parquet": {
+   "bytes": 533638,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SOPHUSDT.parquet": {
+   "bytes": 537627,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SOXSUSDT.parquet": {
+   "bytes": 134434,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SPACEUSDT.parquet": {
+   "bytes": 296140,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SPCXUSDT.parquet": {
+   "bytes": 194939,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SPELLUSDT.parquet": {
+   "bytes": 1689813,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SPKUSDT.parquet": {
+   "bytes": 509827,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SPXUSDT.parquet": {
+   "bytes": 698554,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SPYUSDT.parquet": {
+   "bytes": 223656,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SQDUSDT.parquet": {
+   "bytes": 515333,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SRMUSDT.parquet": {
+   "bytes": 241909,
+   "bundle": "bundle_011.tar"
+  },
+  "um/metrics_1h/SSVUSDT.parquet": {
+   "bytes": 1552929,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STABLEUSDT.parquet": {
+   "bytes": 377408,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STBLUSDT.parquet": {
+   "bytes": 422264,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STEEMUSDT.parquet": {
+   "bytes": 1084635,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STGUSDT.parquet": {
+   "bytes": 1572920,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STMXUSDT.parquet": {
+   "bytes": 1086206,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STORJUSDT.parquet": {
+   "bytes": 1744969,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STOUSDT.parquet": {
+   "bytes": 575714,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STRAXUSDT.parquet": {
+   "bytes": 148042,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STRKUSDT.parquet": {
+   "bytes": 1043700,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/STXUSDT.parquet": {
+   "bytes": 1462923,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SUNUSDT.parquet": {
+   "bytes": 820362,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SUPERUSDT.parquet": {
+   "bytes": 1065708,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SUSDT.parquet": {
+   "bytes": 658194,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SUSHIUSDT.parquet": {
+   "bytes": 1834467,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SWARMSUSDT.parquet": {
+   "bytes": 679465,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SWELLUSDT.parquet": {
+   "bytes": 375476,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SXPUSDT.parquet": {
+   "bytes": 1531974,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SXTUSDT.parquet": {
+   "bytes": 556483,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SYNUSDT.parquet": {
+   "bytes": 821804,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/SYRUPUSDT.parquet": {
+   "bytes": 547639,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TACUSDT.parquet": {
+   "bytes": 490967,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TAGUSDT.parquet": {
+   "bytes": 500828,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TAIKOUSDT.parquet": {
+   "bytes": 507809,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TAKEUSDT.parquet": {
+   "bytes": 436715,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TANSSIUSDT.parquet": {
+   "bytes": 189071,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TAOUSDT.parquet": {
+   "bytes": 986972,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TAUSDT.parquet": {
+   "bytes": 478201,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/THETAUSDT.parquet": {
+   "bytes": 1924970,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/THEUSDT.parquet": {
+   "bytes": 742121,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TIAUSDT.parquet": {
+   "bytes": 1101657,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TLMUSDT.parquet": {
+   "bytes": 1653906,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TNSRUSDT.parquet": {
+   "bytes": 983203,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TOKENUSDT.parquet": {
+   "bytes": 749072,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TOMOUSDT.parquet": {
+   "bytes": 596032,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TONUSDT.parquet": {
+   "bytes": 859780,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TOSHIUSDT.parquet": {
+   "bytes": 443515,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TOWNSUSDT.parquet": {
+   "bytes": 472649,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TQQQUSDT.parquet": {
+   "bytes": 147926,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRADOORUSDT.parquet": {
+   "bytes": 415830,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRBUSDT.parquet": {
+   "bytes": 1879260,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TREEUSDT.parquet": {
+   "bytes": 471014,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRIAUSDT.parquet": {
+   "bytes": 286843,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TROYUSDT.parquet": {
+   "bytes": 166375,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRUSTUSDT.parquet": {
+   "bytes": 370800,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRUTHUSDT.parquet": {
+   "bytes": 410919,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRUUSDT.parquet": {
+   "bytes": 1127829,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TRXUSDT.parquet": {
+   "bytes": 1856184,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TSLAUSDT.parquet": {
+   "bytes": 292554,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TSTUSDT.parquet": {
+   "bytes": 642010,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TURBOUSDT.parquet": {
+   "bytes": 935347,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TURTLEUSDT.parquet": {
+   "bytes": 385512,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TUSDT.parquet": {
+   "bytes": 1509952,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TUTUSDT.parquet": {
+   "bytes": 604385,
+   "bundle": "bundle_012.tar"
+  },
+  "um/metrics_1h/TWTUSDT.parquet": {
+   "bytes": 1082609,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UAIUSDT.parquet": {
+   "bytes": 372808,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UBUSDT.parquet": {
+   "bytes": 426618,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UMAUSDT.parquet": {
+   "bytes": 1247967,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UNFIUSDT.parquet": {
+   "bytes": 951197,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UNITREEUSDT.parquet": {
+   "bytes": 98514,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UNIUSDT.parquet": {
+   "bytes": 1828411,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/USELESSUSDT.parquet": {
+   "bytes": 454595,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/USTCUSDT.parquet": {
+   "bytes": 1080273,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/USUALUSDT.parquet": {
+   "bytes": 700324,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/USUSDT.parquet": {
+   "bytes": 345960,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/UXLINKUSDT.parquet": {
+   "bytes": 364326,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VANAUSDT.parquet": {
+   "bytes": 726580,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VANRYUSDT.parquet": {
+   "bytes": 865482,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VELODROMEUSDT.parquet": {
+   "bytes": 663254,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VELVETUSDT.parquet": {
+   "bytes": 481557,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VETUSDT.parquet": {
+   "bytes": 1871355,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VFYUSDT.parquet": {
+   "bytes": 161959,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VICUSDT.parquet": {
+   "bytes": 494631,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VIDTUSDT.parquet": {
+   "bytes": 226478,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VINEUSDT.parquet": {
+   "bytes": 448957,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VIRTUALUSDT.parquet": {
+   "bytes": 727707,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VOXELUSDT.parquet": {
+   "bytes": 463331,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VTHOUSDT.parquet": {
+   "bytes": 677182,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/VVVUSDT.parquet": {
+   "bytes": 671549,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WALUSDT.parquet": {
+   "bytes": 585956,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WAVESUSDT.parquet": {
+   "bytes": 817688,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WAXPUSDT.parquet": {
+   "bytes": 1110432,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WCTUSDT.parquet": {
+   "bytes": 570137,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WDCUSDT.parquet": {
+   "bytes": 180383,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WETUSDT.parquet": {
+   "bytes": 338604,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WLDUSDT.parquet": {
+   "bytes": 1205042,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WLFIUSDT.parquet": {
+   "bytes": 469805,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WOOUSDT.parquet": {
+   "bytes": 1753866,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/WUSDT.parquet": {
+   "bytes": 1002208,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XAIUSDT.parquet": {
+   "bytes": 1037355,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XANUSDT.parquet": {
+   "bytes": 411863,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XAUTUSDT.parquet": {
+   "bytes": 245487,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XCNUSDT.parquet": {
+   "bytes": 215038,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XEMUSDT.parquet": {
+   "bytes": 991140,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XLMUSDT.parquet": {
+   "bytes": 1841607,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XMRUSDT.parquet": {
+   "bytes": 1981665,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XNYUSDT.parquet": {
+   "bytes": 465107,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XPINUSDT.parquet": {
+   "bytes": 453053,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XPLUSDT.parquet": {
+   "bytes": 449153,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XPTUSDT.parquet": {
+   "bytes": 285154,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XTZUSDT.parquet": {
+   "bytes": 1923646,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XVGUSDT.parquet": {
+   "bytes": 1248096,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/XVSUSDT.parquet": {
+   "bytes": 1280482,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/YALAUSDT.parquet": {
+   "bytes": 183376,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/YBUSDT.parquet": {
+   "bytes": 399270,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/YFIIUSDT.parquet": {
+   "bytes": 88883,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/YFIUSDT.parquet": {
+   "bytes": 1865935,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/YGGUSDT.parquet": {
+   "bytes": 1184636,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/ZAMAUSDT.parquet": {
+   "bytes": 308621,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/ZBTUSDT.parquet": {
+   "bytes": 393880,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/ZENUSDT.parquet": {
+   "bytes": 1885287,
+   "bundle": "bundle_013.tar"
+  },
+  "um/metrics_1h/ZEREBROUSDT.parquet": {
+   "bytes": 687657,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZETAUSDT.parquet": {
+   "bytes": 1003209,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZHIPUUSDT.parquet": {
+   "bytes": 131084,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZILUSDT.parquet": {
+   "bytes": 1867977,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZKCUSDT.parquet": {
+   "bytes": 423795,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZKJUSDT.parquet": {
+   "bytes": 352265,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZKPUSDT.parquet": {
+   "bytes": 327414,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZKUSDT.parquet": {
+   "bytes": 888100,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZORAUSDT.parquet": {
+   "bytes": 477890,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZROUSDT.parquet": {
+   "bytes": 897187,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/ZRXUSDT.parquet": {
+   "bytes": 1923102,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/\u5e01\u5b89\u4eba\u751fUSDT.parquet": {
+   "bytes": 391625,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/\u6211\u8e0f\u9a6c\u6765\u4e86USDT.parquet": {
+   "bytes": 296563,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/\u725b\u6765USDT.parquet": {
+   "bytes": 86212,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_1h/\u9f99\u867eUSDT.parquet": {
+   "bytes": 253619,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_5m/1000PEPEUSDT.parquet": {
+   "bytes": 14959170,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_5m/ADAUSDT.parquet": {
+   "bytes": 17750380,
+   "bundle": "bundle_014.tar"
+  },
+  "um/metrics_5m/AVAXUSDT.parquet": {
+   "bytes": 17304377,
+   "bundle": "bundle_015.tar"
+  },
+  "um/metrics_5m/BNBUSDT.parquet": {
+   "bytes": 18984177,
+   "bundle": "bundle_015.tar"
+  },
+  "um/metrics_5m/BTCUSDT.parquet": {
+   "bytes": 19572226,
+   "bundle": "bundle_016.tar"
+  },
+  "um/metrics_5m/DOGEUSDT.parquet": {
+   "bytes": 18627010,
+   "bundle": "bundle_016.tar"
+  },
+  "um/metrics_5m/ENAUSDT.parquet": {
+   "bytes": 11329851,
+   "bundle": "bundle_017.tar"
+  },
+  "um/metrics_5m/ETHUSDT.parquet": {
+   "bytes": 19670184,
+   "bundle": "bundle_017.tar"
+  },
+  "um/metrics_5m/HYPEUSDT.parquet": {
+   "bytes": 7159679,
+   "bundle": "bundle_017.tar"
+  },
+  "um/metrics_5m/LINKUSDT.parquet": {
+   "bytes": 19481436,
+   "bundle": "bundle_018.tar"
+  },
+  "um/metrics_5m/SNDKUSDT.parquet": {
+   "bytes": 3046179,
+   "bundle": "bundle_018.tar"
+  },
+  "um/metrics_5m/SOLUSDT.parquet": {
+   "bytes": 18076950,
+   "bundle": "bundle_018.tar"
+  },
+  "um/metrics_5m/SOXLUSDT.parquet": {
+   "bytes": 2610082,
+   "bundle": "bundle_018.tar"
+  },
+  "um/metrics_5m/SUIUSDT.parquet": {
+   "bytes": 15080043,
+   "bundle": "bundle_019.tar"
+  },
+  "um/metrics_5m/TRUMPUSDT.parquet": {
+   "bytes": 8790008,
+   "bundle": "bundle_019.tar"
+  },
+  "um/metrics_5m/WIFUSDT.parquet": {
+   "bytes": 12733270,
+   "bundle": "bundle_019.tar"
+  },
+  "um/metrics_5m/XAGUSDT.parquet": {
+   "bytes": 4429831,
+   "bundle": "bundle_019.tar"
+  },
+  "um/metrics_5m/XAUUSDT.parquet": {
+   "bytes": 4663153,
+   "bundle": "bundle_020.tar"
+  },
+  "um/metrics_5m/XRPUSDT.parquet": {
+   "bytes": 19057169,
+   "bundle": "bundle_020.tar"
+  },
+  "um/metrics_5m/ZECUSDT.parquet": {
+   "bytes": 19658041,
+   "bundle": "bundle_020.tar"
+  },
+  "universes.json": {
+   "bytes": 38249,
+   "bundle": "bundle_020.tar"
+  }
+ },
+ "bundles": {
+  "bundle_001.tar": 44961973,
+  "bundle_002.tar": 44567038,
+  "bundle_003.tar": 44939724,
+  "bundle_004.tar": 44320363,
+  "bundle_005.tar": 44555999,
+  "bundle_006.tar": 43912765,
+  "bundle_007.tar": 44850809,
+  "bundle_008.tar": 44476223,
+  "bundle_009.tar": 43332026,
+  "bundle_010.tar": 44612561,
+  "bundle_011.tar": 43561076,
+  "bundle_012.tar": 44583490,
+  "bundle_013.tar": 44606479,
+  "bundle_014.tar": 42717249,
+  "bundle_015.tar": 36288554,
+  "bundle_016.tar": 38199236,
+  "bundle_017.tar": 38159714,
+  "bundle_018.tar": 43214647,
+  "bundle_019.tar": 41033152,
+  "bundle_020.tar": 43416612
+ },
+ "created_utc": "2026-11-29T06:06:44.506360+00:00",
+ "stats": {
+  "ok": 599778,
+  "missing": 0,
+  "err": 0,
+  "bytes": 6285613188
+ }
+}
